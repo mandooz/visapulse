@@ -1,0 +1,9 @@
+# VisaPulse
+
+> Reverse Trip Matcher answering "Where can I fly this month?" across 20 passports (800 visa rules), 40 global destinations, 12-month climate curves, live Open-Meteo weather, and weekly FX purchasing power.
+
+## Core Pages
+- [Reverse Trip Matcher](https://visa.world360hub.com/): Match passport, travel month, daily budget, and climate preferences.
+- [Egypt Passport Guide](https://visa.world360hub.com/passport/egypt): Visa-free, VOA, and eVisa travel destinations.
+- [Saudi Arabia Passport Guide](https://visa.world360hub.com/passport/saudi-arabia): Visa-free & eVisa hub.
+- [Methodology](https://visa.world360hub.com/about): Scoring weights, Open-Meteo & Open-FX automation.
