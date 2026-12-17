@@ -4,5 +4,11 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "visa.world360hub.com",
+      "custom_domain": true
+    }
+  ]
 }
