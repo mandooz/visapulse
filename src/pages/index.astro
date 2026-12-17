@@ -1,0 +1,300 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TripMatcher from '../components/TripMatcher.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE } from '../config/site';
+import {
+  DESTINATIONS,
+  FX_RATES,
+  getDefaultNextMonthIndex,
+  LIVE_WEATHER,
+  PASSPORTS,
+} from '../lib/data';
+import { formatIsoDate, formatUsd, MONTHS } from '../lib/format';
+import { computeFxAnalysis, getBestMonthsForDestination, matchDestinations } from '../lib/travel-engine';
+
+const nextMonth = getDefaultNextMonthIndex();
+const nextMonthName = MONTHS[nextMonth];
+
+// Compute top seasonal sweet spots (balanced global benchmark using USD)
+const globalSweetSpots = matchDestinations(
+  {
+    passportCode: 'US',
+    monthIndex: nextMonth,
+    dailyBudgetUsd: 105,
+    tripDays: 7,
+    climateVibe: 'any',
+    visaFilter: 'easy',
+    sortBy: 'match',
+  },
+  DESTINATIONS,
+  PASSPORTS,
+  FX_RATES,
+  LIVE_WEATHER
+).slice(0, 6);
+
+// Compute FX sweet spots for USD benchmark
+const topFxDeals = [...DESTINATIONS]
+  .map((dest) => ({
+    dest,
+    fx: computeFxAnalysis('USD', dest.currency, FX_RATES),
+  }))
+  .sort((a, b) => b.fx.fxShiftPct - a.fx.fxShiftPct)
+  .slice(0, 4);
+
+// Passport mobility summaries
+const passportCards = PASSPORTS.map((passport) => {
+  let visaFree = 0;
+  let easyAccess = 0;
+  for (const dest of DESTINATIONS) {
+    const rule = dest.visaByPassport[passport.code];
+    if (!rule) continue;
+    if (rule.status === 'visa-free') {
+      visaFree += 1;
+      easyAccess += 1;
+    } else if (rule.status === 'voa' || rule.status === 'evisa') {
+      easyAccess += 1;
+    }
+  }
+  return { passport, visaFree, easyAccess };
+});
+
+// Group destinations by region for clean SEO directory
+const regions = Array.from(new Set(DESTINATIONS.map((d) => d.region)));
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'VisaPulse Reverse Trip Matcher',
+    url: SITE.url,
+    applicationCategory: 'TravelApplication',
+    operatingSystem: 'Web',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+    description:
+      'Interactive travel matcher scoring 40 destinations across 20 passports by visa access, daily budget, monthly weather, and live FX purchasing power.',
+  },
+];
+---
+
+<BaseLayout
+  title="VisaPulse — Where Can I Go This Month? Reverse Trip Matcher"
+  description={SITE.description}
+  canonicalPath="/"
+  structuredData={structuredData}
+>
+  <section class="section-tight" style="padding-top: 2.25rem;">
+    <div class="container">
+      <div style="max-width: 820px; margin-bottom: 1.75rem;">
+        <span class="eyebrow">20 Passports · 40 Global Hubs · Weekly Live FX &amp; Weather</span>
+        <h1 style="margin-top: 0.7rem;">
+          Stop guessing visas. Match your <span style="color: var(--amber);">passport</span>,{' '}
+          <span style="color: var(--accent);">budget</span> &amp; month first.
+        </h1>
+        <p class="lead" style="margin: 0.85rem 0 0;">
+          Tell VisaPulse which passport you hold, how much you want to spend per day, and the month
+          you want to fly. We rank the best real-world matches using visa friction, monthly climate,
+          and weekly FX purchasing power.
+        </p>
+      </div>
+
+      <TripMatcher initialPassportCode="US" />
+
+      <AdSlot slotKey="topBanner" />
+    </div>
+  </section>
+
+  <!-- Top Seasonal & FX Sweet-Spot Picks -->
+  <section class="section" id="sweet-spots">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Automated Weekly Picks</span>
+          <h2 style="margin-top: 0.5rem;">Top {nextMonthName} Sweet-Spot Destinations</h2>
+          <p class="muted" style="margin: 0.35rem 0 0;">
+            Standout combinations of comfortable {nextMonthName} temperatures, low rain days, and
+            strong daily value. Updated weekly on {formatIsoDate(FX_RATES.updatedAt)}.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        {
+          globalSweetSpots.map((item) => {
+            const bestMonths = getBestMonthsForDestination(item.destination)
+              .map((m) => MONTHS[m].slice(0, 3))
+              .join(' · ');
+            return (
+              <article class="card" style="display: flex; flex-direction: column; gap: 0.65rem;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem;">
+                  <div>
+                    <h3>
+                      <a href={`/destination/${item.destination.slug}`} style="color: var(--text);">
+                        {item.destination.city}
+                      </a>
+                    </h3>
+                    <div class="muted" style="font-size: 0.82rem;">
+                      {item.destination.country} · {item.destination.region}
+                    </div>
+                  </div>
+                  <span class="badge badge-fx-hot mono">{item.matchScore}/100</span>
+                </div>
+
+                <div class="metric-row">
+                  <div class="metric-item">
+                    <small>{nextMonthName} Climate</small>
+                    <strong>
+                      {item.monthTempC}°C · {item.monthRainDays}d rain
+                    </strong>
+                  </div>
+                  <div class="metric-item">
+                    <small>Mid-Range Daily</small>
+                    <strong>{formatUsd(item.destination.dailyBudgetUsd.midrange)}/day</strong>
+                  </div>
+                </div>
+
+                <p class="muted" style="margin: 0; font-size: 0.84rem;">
+                  {item.destination.highlights[0]}. Best months: <strong>{bestMonths}</strong>.
+                </p>
+
+                <div style="margin-top: auto; padding-top: 0.45rem;">
+                  <a href={`/destination/${item.destination.slug}`} class="btn btn-ghost btn-sm">
+                    Explore {item.destination.city} Guide &rarr;
+                  </a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <!-- FX Value Radar Strip -->
+      <div class="panel" style="margin-top: 1.5rem;">
+        <div class="section-head" style="margin-bottom: 1rem;">
+          <div>
+            <span class="eyebrow">FX Purchasing Power Radar</span>
+            <h3 style="margin-top: 0.45rem;">Strongest Currency Value Shifts vs USD Baseline</h3>
+          </div>
+          <span class="muted mono" style="font-size: 0.78rem;">
+            Source: open.er-api.com · {formatIsoDate(FX_RATES.updatedAt)}
+          </span>
+        </div>
+
+        <div class="grid-4">
+          {
+            topFxDeals.map(({ dest, fx }) => (
+              <a
+                href={`/destination/${dest.slug}`}
+                class="card"
+                style="display: block; text-decoration: none; color: inherit;"
+              >
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;">
+                  <strong>{dest.city}</strong>
+                  <span class="badge badge-fx-hot mono">{dest.currency}</span>
+                </div>
+                <div style="margin-top: 0.45rem; font-size: 0.86rem; color: var(--amber); font-weight: 700;">
+                  {fx.badgeLabel}
+                </div>
+                <div class="muted" style="font-size: 0.78rem; margin-top: 0.25rem;">
+                  Mid-range from {formatUsd(dest.dailyBudgetUsd.midrange)}/day
+                </div>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20 Passport Hubs -->
+  <section class="section" id="passports">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Passport-Specific Mobility Hubs</span>
+          <h2 style="margin-top: 0.5rem;">Browse All 20 Passport Travel Guides</h2>
+          <p class="muted" style="margin: 0.35rem 0 0;">
+            Dedicated visa-free, VOA, and eVisa directories pre-configured with each passport’s home
+            currency and live FX conversion.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        {
+          passportCards.map(({ passport, visaFree, easyAccess }) => (
+            <a
+              href={`/passport/${passport.slug}`}
+              class="card"
+              style="display: flex; flex-direction: column; gap: 0.5rem; text-decoration: none; color: inherit;"
+            >
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;">
+                <strong style="font-size: 1rem;">{passport.name}</strong>
+                <span class="badge badge-neutral mono">
+                  {passport.code} · {passport.homeCurrency}
+                </span>
+              </div>
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="badge badge-visa-free">{visaFree} Visa-Free</span>
+                <span class="badge badge-voa">{easyAccess}/40 Easy Entry</span>
+              </div>
+              <span class="muted" style="font-size: 0.78rem; margin-top: auto;">
+                {passport.visaTier} &rarr;
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Regional Directory of all 40 Destinations -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Complete 40-Hub Coverage</span>
+          <h2 style="margin-top: 0.5rem;">Explore All 40 Tracked Destinations</h2>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        {
+          regions.map((region) => {
+            const list = DESTINATIONS.filter((d) => d.region === region);
+            return (
+              <div class="card">
+                <h3 style="margin-bottom: 0.75rem; font-size: 1rem; color: var(--accent);">
+                  {region}
+                </h3>
+                <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem;">
+                  {list.map((dest) => (
+                    <li style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.88rem;">
+                      <a href={`/destination/${dest.slug}`} style="font-weight: 600;">
+                        {dest.city}, {dest.country}
+                      </a>
+                      <span class="muted mono" style="font-size: 0.78rem;">
+                        ${dest.dailyBudgetUsd.midrange}/d
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,4 @@
+# VisaPulse ads.txt
+# Advertising is disabled by default in src/config/monetization.ts.
+# Uncomment and add your Google AdSense publisher ID once approved:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

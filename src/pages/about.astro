@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { FX_RATES, LIVE_WEATHER } from '../lib/data';
+import { formatIsoDate } from '../lib/format';
+---
+
+<BaseLayout
+  title="About & Methodology"
+  description="How VisaPulse scores 40 global destinations across 20 passports using visa friction, daily budget headroom, 12-month climate averages, live Open-Meteo conditions, and weekly FX rates."
+  canonicalPath="/about"
+>
+  <section class="section">
+    <div class="container prose">
+      <span class="eyebrow">Transparent Travel Data</span>
+      <h1 style="margin-top: 0.6rem;">About VisaPulse &amp; Scoring Methodology</h1>
+      <p class="lead" style="margin-top: 0.75rem;">
+        Most travel sites ask <em>where</em> you want to go, only for you to discover expensive
+        embassy appointments, monsoon rain, or budget shock. VisaPulse reverses the flow: start with
+        your passport, your travel month, and your real daily budget.
+      </p>
+
+      <h2>How the 0–100 Reverse Trip Match Score Works</h2>
+      <p>
+        Every time you move a filter in the Reverse Trip Matcher, VisaPulse calculates a transparent
+        four-pillar score directly in your browser:
+      </p>
+      <ul>
+        <li>
+          <strong>Visa Friction (0–32 points):</strong> Visa-free access scores 32, Visa on Arrival
+          scores 27, online eVisa/eTA scores 23, and advance embassy visas score 6.
+        </li>
+        <li>
+          <strong>Budget Headroom (0–28 points):</strong> Compares your daily USD budget against
+          realistic Backpacker, Mid-Range, and Comfort ground spend tiers (stay, food, local
+          transit, and activities).
+        </li>
+        <li>
+          <strong>Exact Month Climate Fit (0–25 points):</strong> Scores the selected month’s
+          historical daytime temperature against your preferred Climate Vibe plus a dryness bonus
+          based on average monthly rain days.
+        </li>
+        <li>
+          <strong>FX Purchasing Power &amp; Cost Value (0–15 points):</strong> Compares live cross
+          exchange rates between your passport’s home currency and the destination’s local currency
+          against historical baselines, paired with relative local cost value.
+        </li>
+      </ul>
+
+      <h2>Automated Weekly Data Pipeline</h2>
+      <p>
+        VisaPulse runs an automated weekly update pipeline without hidden paywalls or synthetic
+        ratings:
+      </p>
+      <ul>
+        <li>
+          <strong>Live Exchange Rates:</strong> Refreshed weekly from the open{' '}
+          <code>open.er-api.com</code> USD benchmark feed (last synced{' '}
+          <strong class="mono">{formatIsoDate(FX_RATES.updatedAt)}</strong>).
+        </li>
+        <li>
+          <strong>Live Weather Snapshots:</strong> Rotating current-condition observations fetched
+          from the free <code>Open-Meteo</code> forecast API (last synced{' '}
+          <strong class="mono">{formatIsoDate(LIVE_WEATHER.updatedAt)}</strong>).
+        </li>
+        <li>
+          <strong>Zero Fake Ratings:</strong> VisaPulse never publishes fabricated review scores or
+          synthetic star ratings. Every score on this site is computed deterministically from
+          published visa, climate, budget, and currency inputs.
+        </li>
+      </ul>
+
+      <h2>Verification Disclaimer</h2>
+      <p>
+        Immigration rules, eVisa portals, and temporary visa-waiver pilots can change at any time.
+        Always confirm final entry rules with official government immigration portals or airline
+        TIMATIC checks prior to purchasing non-refundable tickets.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

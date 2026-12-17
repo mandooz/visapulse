@@ -1,0 +1,47 @@
+name: Weekly Travel Data Sync & Build
+
+on:
+  schedule:
+    - cron: '45 6 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync live FX rates and Open-Meteo snapshots
+        run: node scripts/sync-travel-data.mjs
+
+      - name: Verify dataset health
+        run: node scripts/verify-health.mjs
+
+      - name: Type-check and build Astro site
+        run: npm run build
+
+      - name: Commit updated travel data
+        run: |
+          git config user.name "visapulse-bot"
+          git config user.email "visapulse-bot@users.noreply.github.com"
+          git add src/data/fx-rates.json src/data/live-weather.json
+          if git diff --cached --quiet; then
+            echo "No travel data changes to commit."
+          else
+            git commit -m "chore(data): weekly FX and live weather sync"
+            git push
+          fi

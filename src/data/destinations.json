@@ -1,0 +1,5605 @@
+[
+  {
+    "slug": "istanbul",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "countryCode": "TR",
+    "region": "Europe & Mediterranean",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "currency": "TRY",
+    "dailyBudgetUsd": {
+      "backpacker": 48,
+      "midrange": 105,
+      "comfort": 215
+    },
+    "monthlyTempC": [
+      8,
+      9,
+      12,
+      17,
+      22,
+      26,
+      29,
+      29,
+      25,
+      20,
+      15,
+      10
+    ],
+    "monthlyRainDays": [
+      14,
+      12,
+      11,
+      9,
+      7,
+      5,
+      3,
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "safetyScore": 76,
+    "wifiMbps": 65,
+    "flightHubNote": "IST & SAW are global mega-hubs with direct flights from MENA, Europe, Asia, and North America.",
+    "highlights": [
+      "Bosphorus ferries linking European & Asian quarters",
+      "Hagia Sophia, Sultanahmet & Grand Bazaar heritage core",
+      "Late-night mezze, specialty coffee & Karaköy street food"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Conditional e-Visa with valid US/UK/Schengen visa or age <20/>45; otherwise embassy visa"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Conditional e-Visa with valid US/UK/Schengen visa; otherwise embassy visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "tbilisi",
+    "city": "Tbilisi",
+    "country": "Georgia",
+    "countryCode": "GE",
+    "region": "Caucasus & Central Asia",
+    "lat": 41.7151,
+    "lon": 44.8271,
+    "currency": "GEL",
+    "dailyBudgetUsd": {
+      "backpacker": 40,
+      "midrange": 85,
+      "comfort": 165
+    },
+    "monthlyTempC": [
+      6,
+      8,
+      13,
+      18,
+      23,
+      28,
+      31,
+      31,
+      26,
+      19,
+      12,
+      8
+    ],
+    "monthlyRainDays": [
+      6,
+      6,
+      8,
+      10,
+      12,
+      10,
+      7,
+      6,
+      7,
+      7,
+      6,
+      6
+    ],
+    "safetyScore": 84,
+    "wifiMbps": 72,
+    "flightHubNote": "Direct 3–4h flights from Dubai, Riyadh, Istanbul, and major European hubs into TBS.",
+    "highlights": [
+      "Old Town sulfur baths, wooden balconies & Narikala Fortress",
+      "8,000-year wine culture & hearty khachapuri bistros",
+      "Easy day trips to Kazbegi mountain valleys & Kakheti"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d if holding valid US/UK/Schengen/GCC residency"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 365
+      }
+    }
+  },
+  {
+    "slug": "kuala-lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "region": "Southeast Asia",
+    "lat": 3.139,
+    "lon": 101.6869,
+    "currency": "MYR",
+    "dailyBudgetUsd": {
+      "backpacker": 36,
+      "midrange": 78,
+      "comfort": 160
+    },
+    "monthlyTempC": [
+      32,
+      33,
+      33,
+      33,
+      33,
+      33,
+      32,
+      32,
+      32,
+      32,
+      31,
+      31
+    ],
+    "monthlyRainDays": [
+      13,
+      12,
+      15,
+      17,
+      15,
+      11,
+      11,
+      12,
+      14,
+      18,
+      19,
+      16
+    ],
+    "safetyScore": 77,
+    "wifiMbps": 115,
+    "flightHubNote": "KUL is a premier AirAsia & full-service hub connecting Middle East, India, Australia, and ASEAN.",
+    "highlights": [
+      "Petronas Towers skyline & infinity-pool high-rise apartments",
+      "Jalan Alor hawker courts & world-class halal food diversity",
+      "Batu Caves & rapid rail links to Penang and Langkawi"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-free",
+        "stayDays": 30,
+        "note": "Digital Arrival Card (MDAC) required before arrival"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "region": "Southeast Asia",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "currency": "THB",
+    "dailyBudgetUsd": {
+      "backpacker": 35,
+      "midrange": 76,
+      "comfort": 165
+    },
+    "monthlyTempC": [
+      32,
+      33,
+      34,
+      35,
+      34,
+      33,
+      33,
+      33,
+      32,
+      32,
+      32,
+      31
+    ],
+    "monthlyRainDays": [
+      2,
+      3,
+      4,
+      6,
+      13,
+      14,
+      15,
+      16,
+      19,
+      16,
+      6,
+      2
+    ],
+    "safetyScore": 76,
+    "wifiMbps": 140,
+    "flightHubNote": "BKK & DMK offer dense long-haul & regional budget flights across Asia, Europe, and the Gulf.",
+    "highlights": [
+      "Grand Palace, Wat Arun riverside temples & canal boats",
+      "Michelin-listed street food stalls & rooftop skyline bars",
+      "BTS Skytrain convenience with easy hops to Phuket & Chiang Mai"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 60
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 60
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "IN": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 60
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 60
+      }
+    }
+  },
+  {
+    "slug": "bali",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "region": "Southeast Asia",
+    "lat": -8.4095,
+    "lon": 115.1889,
+    "currency": "IDR",
+    "dailyBudgetUsd": {
+      "backpacker": 38,
+      "midrange": 82,
+      "comfort": 185
+    },
+    "monthlyTempC": [
+      30,
+      30,
+      31,
+      31,
+      31,
+      30,
+      29,
+      29,
+      30,
+      31,
+      31,
+      30
+    ],
+    "monthlyRainDays": [
+      19,
+      17,
+      15,
+      11,
+      8,
+      6,
+      5,
+      4,
+      5,
+      9,
+      14,
+      18
+    ],
+    "safetyScore": 80,
+    "wifiMbps": 70,
+    "flightHubNote": "DPS connects easily via Singapore, Kuala Lumpur, Doha, Dubai, and direct Australian flights.",
+    "highlights": [
+      "Ubud jungle rice terraces, wellness villas & coworking cafes",
+      "Uluwatu cliffside surf breaks & golden-hour beach clubs",
+      "High-value private pool villas at a fraction of Western rates"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "SA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "AE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "MA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "TN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "TR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Paid e-VOA / VOA (~$32), extendable once for 30 days"
+      }
+    }
+  },
+  {
+    "slug": "hanoi",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "region": "Southeast Asia",
+    "lat": 21.0278,
+    "lon": 105.8342,
+    "currency": "VND",
+    "dailyBudgetUsd": {
+      "backpacker": 28,
+      "midrange": 62,
+      "comfort": 135
+    },
+    "monthlyTempC": [
+      20,
+      21,
+      24,
+      28,
+      32,
+      33,
+      33,
+      32,
+      31,
+      29,
+      25,
+      22
+    ],
+    "monthlyRainDays": [
+      7,
+      9,
+      11,
+      11,
+      13,
+      14,
+      15,
+      16,
+      13,
+      10,
+      7,
+      5
+    ],
+    "safetyScore": 81,
+    "wifiMbps": 95,
+    "flightHubNote": "HAN has fast connections via Bangkok, Singapore, Doha, Seoul, and Tokyo.",
+    "highlights": [
+      "Old Quarter egg-coffee alleys & legendary pho street kitchens",
+      "Gateway to Ha Long Bay cruises & Ninh Binh limestone valleys",
+      "Among the lowest daily costs in Asia with fast fiber Wi-Fi"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "CA": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 45
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "East Asia",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "currency": "JPY",
+    "dailyBudgetUsd": {
+      "backpacker": 68,
+      "midrange": 135,
+      "comfort": 285
+    },
+    "monthlyTempC": [
+      10,
+      11,
+      14,
+      19,
+      23,
+      26,
+      30,
+      31,
+      27,
+      22,
+      17,
+      12
+    ],
+    "monthlyRainDays": [
+      5,
+      6,
+      10,
+      10,
+      11,
+      12,
+      11,
+      10,
+      12,
+      11,
+      7,
+      5
+    ],
+    "safetyScore": 95,
+    "wifiMbps": 185,
+    "flightHubNote": "HND & NRT serve nonstop routes across North America, Europe, Middle East, and Asia-Pacific.",
+    "highlights": [
+      "Ultra-punctual rail network connecting Shibuya, Shinjuku & Asakusa",
+      "Unrivaled culinary depth from ¥1,000 ramen bars to izakaya alleys",
+      "Favorable yen exchange rate unlocks strong value for foreign visitors"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "region": "East Asia",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "currency": "KRW",
+    "dailyBudgetUsd": {
+      "backpacker": 62,
+      "midrange": 122,
+      "comfort": 245
+    },
+    "monthlyTempC": [
+      2,
+      5,
+      11,
+      18,
+      23,
+      27,
+      29,
+      30,
+      26,
+      20,
+      12,
+      4
+    ],
+    "monthlyRainDays": [
+      6,
+      5,
+      7,
+      8,
+      9,
+      10,
+      15,
+      13,
+      9,
+      6,
+      8,
+      7
+    ],
+    "safetyScore": 93,
+    "wifiMbps": 210,
+    "flightHubNote": "Incheon (ICN) is one of Asia’s highest-rated transit hubs with nonstop links worldwide.",
+    "highlights": [
+      "Bukchon Hanok heritage lanes beside futuristic Gangnam & Seongsu",
+      "24-hour dining markets, BBQ districts & specialty cafe culture",
+      "Fastest urban Wi-Fi and seamless metro transit across the city"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "dubai",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "region": "Middle East & North Africa",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "currency": "AED",
+    "dailyBudgetUsd": {
+      "backpacker": 82,
+      "midrange": 175,
+      "comfort": 360
+    },
+    "monthlyTempC": [
+      24,
+      25,
+      28,
+      33,
+      37,
+      39,
+      41,
+      41,
+      38,
+      35,
+      30,
+      26
+    ],
+    "monthlyRainDays": [
+      2,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "safetyScore": 94,
+    "wifiMbps": 165,
+    "flightHubNote": "DXB is the busiest international airport on Earth with direct flights from almost every major hub.",
+    "highlights": [
+      "Guaranteed winter sunshine (Nov–Mar) with pristine urban beaches",
+      "Burj Khalifa, Al Fahidi heritage creeks & desert dune safaris",
+      "Ultra-safe infrastructure, world-class transit & dining"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90,
+        "note": "GCC freedom of movement"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "14-day VOA available with valid US/UK/EU visa or residence"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "MY": {
+        "status": "voa",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "sharm-el-sheikh",
+    "city": "Sharm El Sheikh",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "region": "Middle East & North Africa",
+    "lat": 27.9158,
+    "lon": 34.3299,
+    "currency": "EGP",
+    "dailyBudgetUsd": {
+      "backpacker": 34,
+      "midrange": 74,
+      "comfort": 155
+    },
+    "monthlyTempC": [
+      22,
+      23,
+      26,
+      30,
+      34,
+      37,
+      38,
+      38,
+      35,
+      32,
+      27,
+      23
+    ],
+    "monthlyRainDays": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "safetyScore": 79,
+    "wifiMbps": 38,
+    "flightHubNote": "SSH has frequent low-cost charters from Europe and quick regional links from Cairo, Riyadh, and Amman.",
+    "highlights": [
+      "Ras Mohammed coral reefs & Red Sea snorkeling right off the shore",
+      "Sinai-only free entry stamp for most tourists up to 15 days",
+      "Exceptional resort value backed by competitive EGP exchange rates"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "TR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 15-day Sinai-only stamp or $25 full-Egypt VOA/eVisa"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "amman-petra",
+    "city": "Amman & Petra",
+    "country": "Jordan",
+    "countryCode": "JO",
+    "region": "Middle East & North Africa",
+    "lat": 31.9454,
+    "lon": 35.9284,
+    "currency": "JOD",
+    "dailyBudgetUsd": {
+      "backpacker": 52,
+      "midrange": 112,
+      "comfort": 225
+    },
+    "monthlyTempC": [
+      12,
+      14,
+      18,
+      23,
+      28,
+      31,
+      33,
+      33,
+      31,
+      26,
+      20,
+      14
+    ],
+    "monthlyRainDays": [
+      7,
+      6,
+      5,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      6
+    ],
+    "safetyScore": 82,
+    "wifiMbps": 55,
+    "flightHubNote": "AMM connects directly to Cairo, Dubai, Riyadh, Istanbul, and European capitals.",
+    "highlights": [
+      "Rose-red Petra canyons, Wadi Rum stargazing & Dead Sea floats",
+      "Jordan Pass bundles visa fee & major archeological entries",
+      "Warm hospitality & vibrant Rainbow Street / Jabal Weibdeh cafes"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "JO": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "MY": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      },
+      "ZA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Visa fee waived with Jordan Pass (3+ night stay)"
+      }
+    }
+  },
+  {
+    "slug": "marrakech",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "countryCode": "MA",
+    "region": "Middle East & North Africa",
+    "lat": 31.6295,
+    "lon": -7.9811,
+    "currency": "MAD",
+    "dailyBudgetUsd": {
+      "backpacker": 42,
+      "midrange": 92,
+      "comfort": 195
+    },
+    "monthlyTempC": [
+      19,
+      20,
+      23,
+      25,
+      29,
+      33,
+      37,
+      37,
+      33,
+      28,
+      23,
+      20
+    ],
+    "monthlyRainDays": [
+      5,
+      5,
+      5,
+      4,
+      3,
+      1,
+      1,
+      1,
+      2,
+      4,
+      5,
+      5
+    ],
+    "safetyScore": 78,
+    "wifiMbps": 48,
+    "flightHubNote": "RAK receives dense budget flights from Spain, France, UK, and easy connections from MENA.",
+    "highlights": [
+      "Atmospheric medina riads, Jemaa el-Fnaa & Majorelle gardens",
+      "Atlas Mountain day hikes & Agafay desert sunset camps",
+      "Mild sunlit winters with standout boutique riad value"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "eVisa eligible with valid US/UK/Schengen visa; otherwise embassy visa"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "region": "Europe",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 68,
+      "midrange": 142,
+      "comfort": 280
+    },
+    "monthlyTempC": [
+      15,
+      16,
+      18,
+      20,
+      22,
+      25,
+      28,
+      28,
+      26,
+      22,
+      18,
+      15
+    ],
+    "monthlyRainDays": [
+      10,
+      9,
+      8,
+      8,
+      6,
+      3,
+      1,
+      1,
+      4,
+      8,
+      10,
+      10
+    ],
+    "safetyScore": 87,
+    "wifiMbps": 135,
+    "flightHubNote": "LIS offers transatlantic links to North America & Brazil plus budget flights across Europe.",
+    "highlights": [
+      "Sun-drenched Alfama viewpoints, Tram 28 & riverside cafés",
+      "Sintra fairytale palaces & Atlantic surf beaches 40 minutes away",
+      "Warmest winter capital in mainland Western Europe"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "countryCode": "ES",
+    "region": "Europe",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 70,
+      "midrange": 145,
+      "comfort": 290
+    },
+    "monthlyTempC": [
+      10,
+      12,
+      16,
+      18,
+      22,
+      28,
+      32,
+      32,
+      27,
+      20,
+      14,
+      10
+    ],
+    "monthlyRainDays": [
+      6,
+      5,
+      5,
+      7,
+      6,
+      4,
+      2,
+      2,
+      4,
+      7,
+      7,
+      7
+    ],
+    "safetyScore": 86,
+    "wifiMbps": 155,
+    "flightHubNote": "MAD is Europe’s top gateway to Latin America with rapid AVE trains across Spain.",
+    "highlights": [
+      "Prado & Reina Sofía museums alongside Retiro Park afternoons",
+      "Tapas neighborhoods in La Latina, Malasaña & Chamberí",
+      "High-speed rail day trips to Toledo, Segovia & Seville"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "rome",
+    "city": "Rome",
+    "country": "Italy",
+    "countryCode": "IT",
+    "region": "Europe",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 74,
+      "midrange": 158,
+      "comfort": 315
+    },
+    "monthlyTempC": [
+      12,
+      13,
+      16,
+      19,
+      23,
+      28,
+      31,
+      31,
+      27,
+      22,
+      17,
+      13
+    ],
+    "monthlyRainDays": [
+      8,
+      7,
+      7,
+      7,
+      5,
+      3,
+      2,
+      3,
+      5,
+      7,
+      9,
+      9
+    ],
+    "safetyScore": 81,
+    "wifiMbps": 110,
+    "flightHubNote": "FCO connects nonstop across Europe, North America, Cairo, Dubai, and East Asia.",
+    "highlights": [
+      "Colosseum, Roman Forum & Vatican art masterpieces on foot",
+      "Trastevere trattorias, espresso bars & sunset piazzas",
+      "Ideal shoulder seasons in April–May and October"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "athens",
+    "city": "Athens",
+    "country": "Greece",
+    "countryCode": "GR",
+    "region": "Europe",
+    "lat": 37.9838,
+    "lon": 23.7275,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 58,
+      "midrange": 124,
+      "comfort": 245
+    },
+    "monthlyTempC": [
+      13,
+      14,
+      16,
+      20,
+      25,
+      30,
+      33,
+      33,
+      29,
+      24,
+      19,
+      15
+    ],
+    "monthlyRainDays": [
+      8,
+      7,
+      6,
+      5,
+      3,
+      2,
+      1,
+      1,
+      2,
+      4,
+      7,
+      9
+    ],
+    "safetyScore": 81,
+    "wifiMbps": 82,
+    "flightHubNote": "ATH links easily to Egypt, Gulf capitals, Europe, and North America; Piraeus ferries reach islands.",
+    "highlights": [
+      "Acropolis & Plaka rooftops overlooking the Aegean",
+      "Athens Riviera beaches & quick ferry hops to Cyclades islands",
+      "Stronger Mediterranean value than Western European capitals"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "prague",
+    "city": "Prague",
+    "country": "Czechia",
+    "countryCode": "CZ",
+    "region": "Europe",
+    "lat": 50.0755,
+    "lon": 14.4378,
+    "currency": "CZK",
+    "dailyBudgetUsd": {
+      "backpacker": 55,
+      "midrange": 118,
+      "comfort": 230
+    },
+    "monthlyTempC": [
+      2,
+      4,
+      9,
+      14,
+      19,
+      22,
+      25,
+      24,
+      20,
+      14,
+      7,
+      3
+    ],
+    "monthlyRainDays": [
+      7,
+      6,
+      7,
+      7,
+      9,
+      10,
+      10,
+      9,
+      7,
+      6,
+      7,
+      7
+    ],
+    "safetyScore": 89,
+    "wifiMbps": 120,
+    "flightHubNote": "PRG is a central European hub with low-cost flights across Europe and direct Gulf routes.",
+    "highlights": [
+      "Charles Bridge at dawn, Prague Castle & Baroque Old Town squares",
+      "Walkable historic core with affordable trams & cafe culture",
+      "Atmospheric autumn foliage and Christmas winter markets"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "budapest",
+    "city": "Budapest",
+    "country": "Hungary",
+    "countryCode": "HU",
+    "region": "Europe",
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "currency": "HUF",
+    "dailyBudgetUsd": {
+      "backpacker": 52,
+      "midrange": 110,
+      "comfort": 215
+    },
+    "monthlyTempC": [
+      3,
+      5,
+      11,
+      17,
+      22,
+      25,
+      28,
+      28,
+      23,
+      17,
+      9,
+      4
+    ],
+    "monthlyRainDays": [
+      7,
+      6,
+      6,
+      7,
+      9,
+      9,
+      7,
+      7,
+      6,
+      6,
+      7,
+      7
+    ],
+    "safetyScore": 86,
+    "wifiMbps": 145,
+    "flightHubNote": "BUD is a Wizz Air hub with cheap flights across Europe, Cairo, Dubai, and Riyadh.",
+    "highlights": [
+      "Széchenyi & Gellért thermal baths open year-round",
+      "Illuminated Danube Parliament cruises & Buda Castle views",
+      "One of Europe’s best-value grand capitals in HUF"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Schengen C-visa required"
+      }
+    }
+  },
+  {
+    "slug": "sarajevo",
+    "city": "Sarajevo",
+    "country": "Bosnia & Herzegovina",
+    "countryCode": "BA",
+    "region": "Balkans & Eastern Europe",
+    "lat": 43.8563,
+    "lon": 18.4131,
+    "currency": "BAM",
+    "dailyBudgetUsd": {
+      "backpacker": 38,
+      "midrange": 76,
+      "comfort": 150
+    },
+    "monthlyTempC": [
+      3,
+      6,
+      11,
+      16,
+      21,
+      24,
+      27,
+      27,
+      22,
+      16,
+      10,
+      4
+    ],
+    "monthlyRainDays": [
+      9,
+      9,
+      9,
+      11,
+      12,
+      11,
+      9,
+      8,
+      9,
+      9,
+      10,
+      10
+    ],
+    "safetyScore": 83,
+    "wifiMbps": 65,
+    "flightHubNote": "SJJ offers direct flights from Istanbul, Dubai, Riyadh, Vienna, and Frankfurt.",
+    "highlights": [
+      "Baščaršija Ottoman bazaar meeting Austro-Hungarian boulevards",
+      "Alpine cable car peaks & quick trains to Mostar bridge",
+      "Top European value with halal-friendly culinary heritage"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid multiple-entry US/UK/Schengen visa"
+      }
+    }
+  },
+  {
+    "slug": "tirana",
+    "city": "Tirana",
+    "country": "Albania",
+    "countryCode": "AL",
+    "region": "Balkans & Eastern Europe",
+    "lat": 41.3275,
+    "lon": 19.8187,
+    "currency": "ALL",
+    "dailyBudgetUsd": {
+      "backpacker": 36,
+      "midrange": 74,
+      "comfort": 145
+    },
+    "monthlyTempC": [
+      12,
+      13,
+      16,
+      20,
+      24,
+      29,
+      31,
+      31,
+      27,
+      23,
+      17,
+      13
+    ],
+    "monthlyRainDays": [
+      10,
+      10,
+      9,
+      9,
+      8,
+      5,
+      3,
+      3,
+      5,
+      8,
+      11,
+      11
+    ],
+    "safetyScore": 84,
+    "wifiMbps": 75,
+    "flightHubNote": "TIA has fast-expanding low-cost flights across Italy, UK, Germany, Istanbul, and Abu Dhabi.",
+    "highlights": [
+      "Colorful Blloku cafe scene & Mount Dajti panoramic gondola",
+      "Easy gateway to the turquoise Albanian Riviera & Berat",
+      "Non-Schengen European base with generous stay allowances"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 365
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid used US/UK/Schengen multiple-entry visa"
+      }
+    }
+  },
+  {
+    "slug": "belgrade",
+    "city": "Belgrade",
+    "country": "Serbia",
+    "countryCode": "RS",
+    "region": "Balkans & Eastern Europe",
+    "lat": 44.7866,
+    "lon": 20.4489,
+    "currency": "RSD",
+    "dailyBudgetUsd": {
+      "backpacker": 42,
+      "midrange": 86,
+      "comfort": 170
+    },
+    "monthlyTempC": [
+      4,
+      7,
+      13,
+      18,
+      23,
+      27,
+      29,
+      29,
+      24,
+      18,
+      11,
+      5
+    ],
+    "monthlyRainDays": [
+      9,
+      8,
+      8,
+      9,
+      10,
+      10,
+      7,
+      7,
+      7,
+      7,
+      8,
+      9
+    ],
+    "safetyScore": 83,
+    "wifiMbps": 95,
+    "flightHubNote": "BEG (Air Serbia hub) connects direct to Europe, Istanbul, Cairo, Dubai, and New York.",
+    "highlights": [
+      "Kalemegdan Fortress overlooking the Sava & Danube confluence",
+      "Bohemian Skadarlija dining & vibrant riverside culture",
+      "Non-Schengen European city with strong digital-nomad amenities"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free with valid US/UK/Schengen visa"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d with valid US/UK/Schengen visa"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d with valid US/UK/Schengen visa"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d with valid US/UK/Schengen visa"
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d with valid US/UK/Schengen visa"
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 90d with valid US/UK/Schengen visa"
+      }
+    }
+  },
+  {
+    "slug": "montenegro",
+    "city": "Kotor & Budva",
+    "country": "Montenegro",
+    "countryCode": "ME",
+    "region": "Balkans & Eastern Europe",
+    "lat": 42.4247,
+    "lon": 18.7712,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 48,
+      "midrange": 102,
+      "comfort": 210
+    },
+    "monthlyTempC": [
+      12,
+      13,
+      15,
+      19,
+      23,
+      28,
+      31,
+      31,
+      27,
+      22,
+      17,
+      13
+    ],
+    "monthlyRainDays": [
+      12,
+      11,
+      11,
+      10,
+      8,
+      6,
+      4,
+      4,
+      7,
+      9,
+      13,
+      13
+    ],
+    "safetyScore": 85,
+    "wifiMbps": 70,
+    "flightHubNote": "Fly into Tivat (TIV), Podgorica (TGD), or nearby Dubrovnik across the border.",
+    "highlights": [
+      "Dramatic fjord-like Bay of Kotor & UNESCO medieval walls",
+      "Adriatic coves in Perast, Budva & Sveti Stefan",
+      "Uses the Euro without counting toward Schengen 90/180 days"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 30,
+        "note": "Seasonal summer visa exemption / check exact entry window"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free up to 30d with valid US/UK/Schengen multiple-entry visa"
+      }
+    }
+  },
+  {
+    "slug": "zanzibar",
+    "city": "Zanzibar",
+    "country": "Tanzania",
+    "countryCode": "TZ",
+    "region": "Africa & Indian Ocean",
+    "lat": -6.1659,
+    "lon": 39.2026,
+    "currency": "TZS",
+    "dailyBudgetUsd": {
+      "backpacker": 42,
+      "midrange": 98,
+      "comfort": 220
+    },
+    "monthlyTempC": [
+      32,
+      32,
+      32,
+      30,
+      29,
+      29,
+      28,
+      28,
+      29,
+      30,
+      31,
+      31
+    ],
+    "monthlyRainDays": [
+      7,
+      6,
+      12,
+      17,
+      14,
+      6,
+      4,
+      4,
+      5,
+      8,
+      12,
+      10
+    ],
+    "safetyScore": 77,
+    "wifiMbps": 34,
+    "flightHubNote": "ZNZ connects directly via Doha, Dubai, Nairobi, Addis Ababa, and seasonal European flights.",
+    "highlights": [
+      "Powdery white-sand beaches in Nungwi, Kendwa & Paje",
+      "UNESCO Stone Town spice markets & sunset dhow cruises",
+      "Effortless VOA / eVisa for nearly all global passports"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "SA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "AE": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "MA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "TN": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "TR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "VOA or online eVisa (~$50; $100 for US citizens)"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "cape-town",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "region": "Africa & Indian Ocean",
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "currency": "ZAR",
+    "dailyBudgetUsd": {
+      "backpacker": 44,
+      "midrange": 96,
+      "comfort": 215
+    },
+    "monthlyTempC": [
+      26,
+      27,
+      25,
+      23,
+      20,
+      18,
+      18,
+      18,
+      19,
+      21,
+      24,
+      25
+    ],
+    "monthlyRainDays": [
+      3,
+      3,
+      4,
+      6,
+      9,
+      11,
+      10,
+      10,
+      8,
+      6,
+      4,
+      4
+    ],
+    "safetyScore": 68,
+    "wifiMbps": 85,
+    "flightHubNote": "CPT serves direct flights from London, Frankfurt, Doha, Dubai, and US hubs.",
+    "highlights": [
+      "Table Mountain cableway, Cape Point & Boulders penguin cove",
+      "World-class restaurants & Stellenbosch vineyards at ZAR value",
+      "Peak Southern Hemisphere summer from November to March"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      }
+    }
+  },
+  {
+    "slug": "nairobi",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "countryCode": "KE",
+    "region": "Africa & Indian Ocean",
+    "lat": -1.2921,
+    "lon": 36.8219,
+    "currency": "KES",
+    "dailyBudgetUsd": {
+      "backpacker": 40,
+      "midrange": 92,
+      "comfort": 205
+    },
+    "monthlyTempC": [
+      25,
+      26,
+      26,
+      24,
+      23,
+      22,
+      21,
+      22,
+      24,
+      25,
+      24,
+      24
+    ],
+    "monthlyRainDays": [
+      5,
+      5,
+      10,
+      16,
+      13,
+      6,
+      4,
+      5,
+      5,
+      9,
+      14,
+      9
+    ],
+    "safetyScore": 69,
+    "wifiMbps": 62,
+    "flightHubNote": "NBO is East Africa’s primary aviation hub with direct flights from Europe, MENA, and India.",
+    "highlights": [
+      "Only capital city with a wildlife safari national park on its edge",
+      "Cool highland climate (21–26°C) year-round with rich coffee scene",
+      "Fast digital eTA system accessible to almost every passport"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "AE": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "US": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "GB": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "DE": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "FR": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "ES": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "CA": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "AU": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "BR": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "JP": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "KR": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "MY": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Kenya Electronic Travel Authorisation (eTA) online before travel"
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "mauritius",
+    "city": "Port Louis & Grand Baie",
+    "country": "Mauritius",
+    "countryCode": "MU",
+    "region": "Africa & Indian Ocean",
+    "lat": -20.1609,
+    "lon": 57.5012,
+    "currency": "MUR",
+    "dailyBudgetUsd": {
+      "backpacker": 52,
+      "midrange": 118,
+      "comfort": 255
+    },
+    "monthlyTempC": [
+      30,
+      30,
+      30,
+      29,
+      27,
+      26,
+      25,
+      25,
+      26,
+      27,
+      29,
+      30
+    ],
+    "monthlyRainDays": [
+      14,
+      15,
+      15,
+      12,
+      10,
+      9,
+      10,
+      9,
+      7,
+      6,
+      7,
+      11
+    ],
+    "safetyScore": 86,
+    "wifiMbps": 74,
+    "flightHubNote": "MRU connects via Dubai, Istanbul, Paris, London, Mumbai, and Johannesburg.",
+    "highlights": [
+      "Turquoise coral lagoons, Le Morne cliffs & Chamarel waterfalls",
+      "Visa-free entry for all 20 tracked passports including Egypt & India",
+      "Safe, multicultural island with French-Creole-Indian cuisine"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 60
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "maldives",
+    "city": "Malé & Local Islands",
+    "country": "Maldives",
+    "countryCode": "MV",
+    "region": "South Asia & Indian Ocean",
+    "lat": 4.1755,
+    "lon": 73.5093,
+    "currency": "MVR",
+    "dailyBudgetUsd": {
+      "backpacker": 62,
+      "midrange": 148,
+      "comfort": 390
+    },
+    "monthlyTempC": [
+      30,
+      31,
+      31,
+      32,
+      31,
+      31,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "monthlyRainDays": [
+      5,
+      4,
+      6,
+      9,
+      13,
+      12,
+      11,
+      11,
+      13,
+      13,
+      11,
+      9
+    ],
+    "safetyScore": 86,
+    "wifiMbps": 52,
+    "flightHubNote": "MLE has frequent nonstop flights from Doha, Dubai, Abu Dhabi, Istanbul, India, and Singapore.",
+    "highlights": [
+      "Free 30-day Visa on Arrival for EVERY nationality worldwide",
+      "Local guesthouse islands (Maafushi, Thulusdhoo) keep budgets sane",
+      "Crystal-clear manta ray & house-reef snorkeling Jan–Apr"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "SA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "AE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "MA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "TN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "TR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "MY": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      },
+      "ZA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free 30-day tourist VOA + online IMUGA declaration"
+      }
+    }
+  },
+  {
+    "slug": "sri-lanka",
+    "city": "Colombo & Galle",
+    "country": "Sri Lanka",
+    "countryCode": "LK",
+    "region": "South Asia & Indian Ocean",
+    "lat": 6.9271,
+    "lon": 79.8612,
+    "currency": "LKR",
+    "dailyBudgetUsd": {
+      "backpacker": 30,
+      "midrange": 68,
+      "comfort": 155
+    },
+    "monthlyTempC": [
+      31,
+      31,
+      32,
+      32,
+      31,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "monthlyRainDays": [
+      6,
+      5,
+      8,
+      13,
+      17,
+      15,
+      11,
+      10,
+      13,
+      17,
+      15,
+      9
+    ],
+    "safetyScore": 79,
+    "wifiMbps": 48,
+    "flightHubNote": "CMB connects easily from Dubai, Doha, Riyadh, India, Kuala Lumpur, and Singapore.",
+    "highlights": [
+      "Galle Dutch Fort sunsets & southern surf beaches in Weligama",
+      "Scenic Ella tea-country rail rides & Yala leopard safaris",
+      "Two monsoon zones mean dry coastal sunshine somewhere all year"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "AE": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "US": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "GB": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "DE": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "FR": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "ES": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "CA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "AU": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "IN": {
+        "status": "visa-free",
+        "stayDays": 30,
+        "note": "Fee-free ETA pilot / streamlined entry"
+      },
+      "BR": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 30,
+        "note": "Fee-free ETA pilot / streamlined entry"
+      },
+      "KR": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30,
+        "note": "Fee-free ETA pilot / streamlined entry"
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Online ETA / eVisa available prior to departure"
+      }
+    }
+  },
+  {
+    "slug": "singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "region": "Southeast Asia",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "currency": "SGD",
+    "dailyBudgetUsd": {
+      "backpacker": 76,
+      "midrange": 162,
+      "comfort": 330
+    },
+    "monthlyTempC": [
+      30,
+      31,
+      32,
+      32,
+      32,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      30
+    ],
+    "monthlyRainDays": [
+      13,
+      10,
+      14,
+      15,
+      14,
+      13,
+      13,
+      14,
+      13,
+      15,
+      18,
+      17
+    ],
+    "safetyScore": 96,
+    "wifiMbps": 240,
+    "flightHubNote": "Changi (SIN) is a global tier-1 hub linking Europe, Middle East, Australia, and all of Asia.",
+    "highlights": [
+      "Gardens by the Bay, Marina Bay skyline & Changi Jewel",
+      "Affordable Michelin Bib Gourmand hawker centers citywide",
+      "Safest, cleanest transit city in Asia with blazing fiber speed"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Authorized agent e-Visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "manila",
+    "city": "Manila & Palawan Hub",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "region": "Southeast Asia",
+    "lat": 14.5995,
+    "lon": 120.9842,
+    "currency": "PHP",
+    "dailyBudgetUsd": {
+      "backpacker": 34,
+      "midrange": 74,
+      "comfort": 165
+    },
+    "monthlyTempC": [
+      30,
+      31,
+      33,
+      34,
+      34,
+      32,
+      31,
+      31,
+      31,
+      31,
+      31,
+      30
+    ],
+    "monthlyRainDays": [
+      4,
+      3,
+      3,
+      4,
+      11,
+      16,
+      20,
+      21,
+      19,
+      15,
+      11,
+      7
+    ],
+    "safetyScore": 72,
+    "wifiMbps": 78,
+    "flightHubNote": "MNL is the springboard to El Nido, Coron, Cebu, and Siargao with wide Gulf & East Asia flights.",
+    "highlights": [
+      "Direct domestic hops to world-famous Palawan & Boracay lagoons",
+      "English spoken fluently across hospitality and transport",
+      "Dry season from January to May delivers idyllic island hopping"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 14,
+        "note": "14-day visa-free if holding valid US/UK/Schengen/Japan/Australia/Singapore visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 59
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 30
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 30
+      }
+    }
+  },
+  {
+    "slug": "mexico-city",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "region": "Americas",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "currency": "MXN",
+    "dailyBudgetUsd": {
+      "backpacker": 46,
+      "midrange": 104,
+      "comfort": 220
+    },
+    "monthlyTempC": [
+      21,
+      23,
+      25,
+      26,
+      26,
+      24,
+      23,
+      23,
+      22,
+      22,
+      22,
+      21
+    ],
+    "monthlyRainDays": [
+      2,
+      2,
+      3,
+      6,
+      10,
+      15,
+      18,
+      17,
+      15,
+      9,
+      4,
+      2
+    ],
+    "safetyScore": 72,
+    "wifiMbps": 95,
+    "flightHubNote": "MEX offers nonstop connectivity across the Americas and direct European flights.",
+    "highlights": [
+      "Eternal-spring highland weather (21–26°C) in Roma & Condesa",
+      "Teotihuacán pyramids, Frida Kahlo Museum & world-class tacos",
+      "Deep creative dining & design scene with strong urban transit"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      },
+      "BR": {
+        "status": "evisa",
+        "stayDays": 180
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 180
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 30,
+        "note": "Visa-free if holding valid US, UK, Canada, Japan, or Schengen visa"
+      }
+    }
+  },
+  {
+    "slug": "medellin",
+    "city": "Medellín",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "region": "Americas",
+    "lat": 6.2476,
+    "lon": -75.5658,
+    "currency": "COP",
+    "dailyBudgetUsd": {
+      "backpacker": 36,
+      "midrange": 78,
+      "comfort": 165
+    },
+    "monthlyTempC": [
+      27,
+      27,
+      27,
+      26,
+      26,
+      27,
+      27,
+      27,
+      26,
+      25,
+      25,
+      26
+    ],
+    "monthlyRainDays": [
+      9,
+      10,
+      14,
+      18,
+      19,
+      14,
+      12,
+      13,
+      16,
+      19,
+      17,
+      11
+    ],
+    "safetyScore": 71,
+    "wifiMbps": 98,
+    "flightHubNote": "MDE has nonstop flights from Miami, Panama City, Bogotá, and Madrid.",
+    "highlights": [
+      "City of Eternal Spring: comfortable 25–27°C mountain days all year",
+      "El Poblado & Laureles cafes, Metrocable views & Guatapé rock",
+      "Generous 90-day visa-free stays for most Western & LatAm passports"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "rio-de-janeiro",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "region": "Americas",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "currency": "BRL",
+    "dailyBudgetUsd": {
+      "backpacker": 44,
+      "midrange": 98,
+      "comfort": 215
+    },
+    "monthlyTempC": [
+      30,
+      31,
+      30,
+      28,
+      26,
+      25,
+      25,
+      26,
+      26,
+      27,
+      28,
+      29
+    ],
+    "monthlyRainDays": [
+      12,
+      10,
+      11,
+      9,
+      8,
+      6,
+      6,
+      6,
+      8,
+      10,
+      11,
+      13
+    ],
+    "safetyScore": 66,
+    "wifiMbps": 115,
+    "flightHubNote": "GIG links directly to Lisbon, Madrid, Paris, Dubai (via GRU), and major US hubs.",
+    "highlights": [
+      "Copacabana, Ipanema & Sugarloaf dramatic coastal mountain skyline",
+      "Christ the Redeemer & Tijuca urban rainforest trails",
+      "Favorable BRL exchange rate stretches mid-range travel budgets"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Brazil eVisa system applies"
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Brazil eVisa system applies"
+      },
+      "AU": {
+        "status": "evisa",
+        "stayDays": 90,
+        "note": "Brazil eVisa system applies"
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 365,
+        "note": "Domestic travel (citizen entry)"
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "buenos-aires",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "region": "Americas",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "currency": "ARS",
+    "dailyBudgetUsd": {
+      "backpacker": 42,
+      "midrange": 94,
+      "comfort": 195
+    },
+    "monthlyTempC": [
+      29,
+      28,
+      26,
+      22,
+      18,
+      15,
+      14,
+      16,
+      18,
+      22,
+      25,
+      28
+    ],
+    "monthlyRainDays": [
+      8,
+      7,
+      8,
+      7,
+      6,
+      6,
+      6,
+      6,
+      7,
+      9,
+      8,
+      8
+    ],
+    "safetyScore": 74,
+    "wifiMbps": 92,
+    "flightHubNote": "EZE connects directly with Madrid, Rome, London, Miami, and São Paulo.",
+    "highlights": [
+      "Palermo tree-lined boulevards, Recoleta architecture & tango salons",
+      "World-famous parrilla steakhouses, wine bars & late-night theater",
+      "Ideal spring/autumn climate Oct–Dec and Mar–Apr"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "lima",
+    "city": "Lima",
+    "country": "Peru",
+    "countryCode": "PE",
+    "region": "Americas",
+    "lat": -12.0464,
+    "lon": -77.0428,
+    "currency": "PEN",
+    "dailyBudgetUsd": {
+      "backpacker": 38,
+      "midrange": 84,
+      "comfort": 180
+    },
+    "monthlyTempC": [
+      26,
+      27,
+      26,
+      24,
+      22,
+      20,
+      19,
+      19,
+      20,
+      21,
+      23,
+      25
+    ],
+    "monthlyRainDays": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "safetyScore": 72,
+    "wifiMbps": 88,
+    "flightHubNote": "LIM is South America’s Pacific gateway with direct hops to Cusco & Machu Picchu.",
+    "highlights": [
+      "Latin America’s culinary capital (ceviche, Nikkei & Barranco cafés)",
+      "Virtually zero rainfall all year along Miraflores ocean cliffs",
+      "Fast domestic connections to Cusco, Sacred Valley & Machu Picchu"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 90
+      }
+    }
+  },
+  {
+    "slug": "cyprus",
+    "city": "Limassol & Paphos",
+    "country": "Cyprus",
+    "countryCode": "CY",
+    "region": "Europe & Mediterranean",
+    "lat": 34.7071,
+    "lon": 33.0226,
+    "currency": "EUR",
+    "dailyBudgetUsd": {
+      "backpacker": 58,
+      "midrange": 124,
+      "comfort": 245
+    },
+    "monthlyTempC": [
+      17,
+      17,
+      19,
+      22,
+      26,
+      30,
+      32,
+      32,
+      30,
+      27,
+      22,
+      18
+    ],
+    "monthlyRainDays": [
+      9,
+      8,
+      6,
+      3,
+      2,
+      1,
+      0,
+      0,
+      1,
+      3,
+      5,
+      8
+    ],
+    "safetyScore": 89,
+    "wifiMbps": 95,
+    "flightHubNote": "LCA & PFO have quick 1–2h flights from Cairo, Amman, Tel Aviv, Dubai, and Europe.",
+    "highlights": [
+      "Over 320 sunny days a year with warm swimming seas May–Nov",
+      "Ancient Paphos mosaics, Troodos mountain villages & blue lagoons",
+      "Ultra-safe EU island with English widely spoken everywhere"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "SA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JO": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "MA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "TN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "IN": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "TR": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "visa-required",
+        "stayDays": 90,
+        "note": "Visa-free entry allowed with valid multiple-entry Schengen visa"
+      }
+    }
+  },
+  {
+    "slug": "oman",
+    "city": "Muscat",
+    "country": "Oman",
+    "countryCode": "OM",
+    "region": "Middle East & North Africa",
+    "lat": 23.588,
+    "lon": 58.3829,
+    "currency": "OMR",
+    "dailyBudgetUsd": {
+      "backpacker": 62,
+      "midrange": 132,
+      "comfort": 265
+    },
+    "monthlyTempC": [
+      25,
+      26,
+      29,
+      34,
+      38,
+      39,
+      37,
+      35,
+      35,
+      34,
+      30,
+      26
+    ],
+    "monthlyRainDays": [
+      2,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "safetyScore": 93,
+    "wifiMbps": 80,
+    "flightHubNote": "MCT offers quick connections across GCC, Cairo, India, Istanbul, and European capitals.",
+    "highlights": [
+      "Emerald Wadi Shab canyons, Wahiba Sands & Jebel Akhdar mountains",
+      "Authentic Muttrah Souq & dramatic Sultan Qaboos Grand Mosque",
+      "One of the safest, calmest winter-sun road-trip destinations"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "14-day visa-free eligible with valid US/UK/Schengen/GCC residence"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90,
+        "note": "GCC freedom of movement"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90,
+        "note": "GCC freedom of movement"
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "CA": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "14-day visa-free eligible with valid US/UK/Schengen/GCC residence"
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      },
+      "ZA": {
+        "status": "visa-free",
+        "stayDays": 14,
+        "note": "14-day visa-free (or 30-day eVisa)"
+      }
+    }
+  },
+  {
+    "slug": "qatar",
+    "city": "Doha",
+    "country": "Qatar",
+    "countryCode": "QA",
+    "region": "Middle East & North Africa",
+    "lat": 25.2854,
+    "lon": 51.531,
+    "currency": "QAR",
+    "dailyBudgetUsd": {
+      "backpacker": 68,
+      "midrange": 148,
+      "comfort": 310
+    },
+    "monthlyTempC": [
+      22,
+      23,
+      27,
+      32,
+      38,
+      41,
+      41,
+      41,
+      38,
+      35,
+      29,
+      24
+    ],
+    "monthlyRainDays": [
+      2,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "safetyScore": 95,
+    "wifiMbps": 175,
+    "flightHubNote": "DOH (Qatar Airways hub) makes Doha an effortless stopover between Europe, Africa, Asia, and Americas.",
+    "highlights": [
+      "Museum of Islamic Art, Souq Waqif & Pearl waterfront promenades",
+      "Ultra-modern driverless Doha Metro & top-ranked safety index",
+      "Generous stopover hotel deals with mild winter weather Nov–Mar"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Hayya A1 / A3 eVisa online"
+      },
+      "SA": {
+        "status": "visa-free",
+        "stayDays": 90,
+        "note": "GCC freedom of movement"
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 90,
+        "note": "GCC freedom of movement"
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Hayya A1 / A3 eVisa online"
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 30,
+        "note": "Hayya A1 / A3 eVisa online"
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      },
+      "TR": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "MY": {
+        "status": "visa-free",
+        "stayDays": 90
+      },
+      "ZA": {
+        "status": "voa",
+        "stayDays": 30,
+        "note": "Free visa waiver on arrival (Discover Qatar hotel booking may apply for some nationalities)"
+      }
+    }
+  },
+  {
+    "slug": "seychelles",
+    "city": "Mahé & Praslin",
+    "country": "Seychelles",
+    "countryCode": "SC",
+    "region": "Africa & Indian Ocean",
+    "lat": -4.6796,
+    "lon": 55.492,
+    "currency": "SCR",
+    "dailyBudgetUsd": {
+      "backpacker": 78,
+      "midrange": 170,
+      "comfort": 380
+    },
+    "monthlyTempC": [
+      30,
+      30,
+      31,
+      31,
+      30,
+      29,
+      28,
+      28,
+      29,
+      30,
+      30,
+      30
+    ],
+    "monthlyRainDays": [
+      17,
+      13,
+      12,
+      12,
+      11,
+      11,
+      10,
+      10,
+      11,
+      12,
+      14,
+      16
+    ],
+    "safetyScore": 87,
+    "wifiMbps": 54,
+    "flightHubNote": "SEZ connects directly from Dubai, Abu Dhabi, Doha, Addis Ababa, Istanbul, and Zurich.",
+    "highlights": [
+      "Iconic granite boulder beaches (Anse Source d’Argent & Anse Lazio)",
+      "Visa-free visitor permit on arrival for all 20 passports (with Travel Auth)",
+      "Warm equatorial waters & lush Vallée de Mai palm reserves"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "SA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "AE": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "JO": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "MA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "TN": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "US": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "GB": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "DE": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "FR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "ES": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "CA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "AU": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "IN": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "BR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "JP": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "KR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "TR": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "MY": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      },
+      "ZA": {
+        "status": "voa",
+        "stayDays": 90,
+        "note": "Free Visitor Permit on arrival after online Travel Authorization"
+      }
+    }
+  },
+  {
+    "slug": "armenia",
+    "city": "Yerevan",
+    "country": "Armenia",
+    "countryCode": "AM",
+    "region": "Caucasus & Central Asia",
+    "lat": 40.1792,
+    "lon": 44.4991,
+    "currency": "AMD",
+    "dailyBudgetUsd": {
+      "backpacker": 38,
+      "midrange": 82,
+      "comfort": 165
+    },
+    "monthlyTempC": [
+      2,
+      5,
+      12,
+      19,
+      24,
+      29,
+      33,
+      33,
+      28,
+      21,
+      12,
+      5
+    ],
+    "monthlyRainDays": [
+      6,
+      6,
+      7,
+      9,
+      10,
+      6,
+      4,
+      3,
+      4,
+      5,
+      5,
+      6
+    ],
+    "safetyScore": 87,
+    "wifiMbps": 70,
+    "flightHubNote": "EVN has frequent direct links from Dubai, Abu Dhabi, Doha, Cairo (seasonal), and Europe.",
+    "highlights": [
+      "Pink-tuff Cascade complex with Mount Ararat skyline views",
+      "Ancient monasteries (Geghard, Khor Virap) & Lake Sevan day trips",
+      "Safe late-night cafe boulevards & great regional dining value"
+    ],
+    "visaByPassport": {
+      "EG": {
+        "status": "evisa",
+        "stayDays": 21
+      },
+      "SA": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "AE": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "JO": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "MA": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "TN": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "US": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "GB": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "DE": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "FR": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "ES": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "CA": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "AU": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "IN": {
+        "status": "evisa",
+        "stayDays": 21
+      },
+      "BR": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "JP": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "KR": {
+        "status": "visa-free",
+        "stayDays": 180
+      },
+      "TR": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "MY": {
+        "status": "evisa",
+        "stayDays": 120
+      },
+      "ZA": {
+        "status": "evisa",
+        "stayDays": 120
+      }
+    }
+  }
+]

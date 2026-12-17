@@ -1,0 +1,31 @@
+---
+import { MONETIZATION } from '../config/monetization';
+
+interface Props {
+  slotKey: 'topBanner' | 'inFeed' | 'sidebar';
+  label?: string;
+}
+
+const { slotKey, label = 'Advertisement' } = Astro.props;
+const slotId = MONETIZATION.adsense.slots[slotKey];
+const isActive =
+  MONETIZATION.adsense.enabled &&
+  MONETIZATION.adsense.publisherId.trim().length > 0 &&
+  slotId.trim().length > 0;
+---
+
+{
+  isActive && (
+    <aside aria-label={label} style="margin: 1.5rem 0; text-align: center;">
+      <ins
+        class="adsbygoogle"
+        style="display:block"
+        data-ad-client={MONETIZATION.adsense.publisherId}
+        data-ad-slot={slotId}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+      <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+  )
+}

@@ -1,0 +1,188 @@
+---
+import '../styles/global.css';
+import { SITE } from '../config/site';
+import { MONETIZATION } from '../config/monetization';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  noindex?: boolean;
+  structuredData?: Record<string, unknown> | Array<Record<string, unknown>>;
+}
+
+const {
+  title,
+  description = SITE.description,
+  canonicalPath = Astro.url.pathname,
+  noindex = false,
+  structuredData,
+} = Astro.props;
+
+const cleanPath = canonicalPath === '/' ? '/' : canonicalPath.replace(/\/+$/, '');
+const canonicalUrl = new URL(cleanPath, SITE.url).toString();
+const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+
+const jsonLdItems = structuredData
+  ? Array.isArray(structuredData)
+    ? structuredData
+    : [structuredData]
+  : [];
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('visapulse-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (_err) {
+          // Ignore storage restrictions
+        }
+      })();
+    </script>
+
+    {
+      MONETIZATION.adsense.enabled && MONETIZATION.adsense.publisherId && (
+        <script
+          is:inline
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${MONETIZATION.adsense.publisherId}`}
+          crossorigin="anonymous"
+        />
+      )
+    }
+
+    {
+      jsonLdItems.map((item) => (
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(item)} />
+      ))
+    }
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="VisaPulse Home">
+          <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#071829" />
+            <circle cx="32" cy="32" r="22" stroke="#0EA5E9" stroke-width="3" stroke-opacity="0.4" />
+            <circle cx="32" cy="32" r="13" stroke="#22D3EE" stroke-width="3" stroke-opacity="0.7" />
+            <path
+              d="M32 10V32L47 22"
+              stroke="#F59E0B"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="32" cy="32" r="4.5" fill="#F59E0B" />
+          </svg>
+          <span>{SITE.name}</span>
+          <span class="brand-badge">Live FX + Climate</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          {
+            SITE.nav.map((item) => (
+              <a
+                href={item.href}
+                aria-current={cleanPath === item.href ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))
+          }
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="vp-theme-toggle"
+            aria-label="Toggle light or dark color theme"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+            </svg>
+            <span id="vp-theme-label">Light</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div style="max-width: 48ch;">
+            <strong style="font-size: 1.05rem;">{SITE.name}</strong>
+            <p class="muted" style="margin: 0.4rem 0 0; font-size: 0.88rem;">
+              Reverse Trip Matcher combining passport entry rules, real monthly climate averages,
+              live Open-Meteo snapshots, and weekly FX purchasing power across 40 global destinations.
+              Always verify final entry requirements with official embassy or airline TIMATIC advisories before booking.
+            </p>
+          </div>
+
+          <div>
+            <nav class="footer-links" aria-label="Footer links">
+              {SITE.footerLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+            </nav>
+            <p class="muted" style="margin: 0.65rem 0 0; font-size: 0.8rem;">
+              &copy; {new Date().getUTCFullYear()} {SITE.name}. Automated travel intelligence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggleBtn = document.getElementById('vp-theme-toggle');
+      const labelEl = document.getElementById('vp-theme-label');
+
+      function syncThemeUi() {
+        const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        if (labelEl) {
+          labelEl.textContent = current === 'light' ? 'Dark' : 'Light';
+        }
+      }
+
+      syncThemeUi();
+
+      toggleBtn?.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        const next = current === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('visapulse-theme', next);
+        } catch {
+          // Ignore storage restrictions
+        }
+        syncThemeUi();
+      });
+    </script>
+  </body>
+</html>

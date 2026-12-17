@@ -1,0 +1,222 @@
+[
+  {
+    "code": "EG",
+    "slug": "egypt",
+    "name": "Egypt",
+    "demonym": "Egyptian",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "EGP",
+    "currencySymbol": "E£",
+    "visaTier": "Selective Access",
+    "summary": "Strongest effortless access across MENA neighbors, Southeast Asia (Malaysia, Indonesia VOA, Vietnam eVisa), Indian Ocean islands, and East Africa."
+  },
+  {
+    "code": "SA",
+    "slug": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "demonym": "Saudi",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "SAR",
+    "currencySymbol": "SAR ",
+    "visaTier": "Strong Regional & Asia Access",
+    "summary": "Broad visa-free entry across GCC, MENA, Thailand, Malaysia, Georgia, Balkans, South Africa, plus fast eVisas for Turkey, Japan, and Vietnam."
+  },
+  {
+    "code": "AE",
+    "slug": "united-arab-emirates",
+    "name": "United Arab Emirates",
+    "demonym": "Emirati",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "AED",
+    "currencySymbol": "AED ",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "One of the highest-mobility passports worldwide with visa-free entry across Schengen Europe, Balkans, Japan, South Korea, Latin America, and GCC."
+  },
+  {
+    "code": "JO",
+    "slug": "jordan",
+    "name": "Jordan",
+    "demonym": "Jordanian",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "JOD",
+    "currencySymbol": "JOD ",
+    "visaTier": "Regional & Resort Access",
+    "summary": "Direct visa-free access to Turkey, Malaysia, Georgia, and Egypt, paired with smooth VOA and eVisa lanes across Indian Ocean islands and Southeast Asia."
+  },
+  {
+    "code": "MA",
+    "slug": "morocco",
+    "name": "Morocco",
+    "demonym": "Moroccan",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "MAD",
+    "currencySymbol": "MAD ",
+    "visaTier": "Balanced Emerging Access",
+    "summary": "Visa-free reach to Turkey, Malaysia, Brazil, Colombia, South Korea, and the Philippines, plus straightforward VOA/eVisa access across East Africa and Asia."
+  },
+  {
+    "code": "TN",
+    "slug": "tunisia",
+    "name": "Tunisia",
+    "demonym": "Tunisian",
+    "region": "Middle East & North Africa",
+    "homeCurrency": "TND",
+    "currencySymbol": "TND ",
+    "visaTier": "Balanced Emerging Access",
+    "summary": "Standout visa-free access to Japan, Turkey, Malaysia, Brazil, Serbia, Morocco, and Mauritius alongside eVisa/VOA gateways in Asia and Africa."
+  },
+  {
+    "code": "US",
+    "slug": "united-states",
+    "name": "United States",
+    "demonym": "American",
+    "region": "Americas",
+    "homeCurrency": "USD",
+    "currencySymbol": "$",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Visa-free travel across Europe, Japan, South Korea, Southeast Asia hubs, and most of Latin America, backed by global USD purchasing power."
+  },
+  {
+    "code": "GB",
+    "slug": "united-kingdom",
+    "name": "United Kingdom",
+    "demonym": "British",
+    "region": "Europe",
+    "homeCurrency": "GBP",
+    "currencySymbol": "£",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Seamless short-stay mobility across Europe, Americas, East & Southeast Asia, and Commonwealth hubs with strong GBP exchange value."
+  },
+  {
+    "code": "DE",
+    "slug": "germany",
+    "name": "Germany",
+    "demonym": "German",
+    "region": "Europe",
+    "homeCurrency": "EUR",
+    "currencySymbol": "€",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "EU freedom of movement plus visa-free entry across East Asia, Southeast Asia, Balkans, Latin America, and Southern Africa."
+  },
+  {
+    "code": "FR",
+    "slug": "france",
+    "name": "France",
+    "demonym": "French",
+    "region": "Europe",
+    "homeCurrency": "EUR",
+    "currencySymbol": "€",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Unrestricted EU travel combined with top-tier visa-free mobility across Asia-Pacific, the Americas, Morocco, Mauritius, and Seychelles."
+  },
+  {
+    "code": "ES",
+    "slug": "spain",
+    "name": "Spain",
+    "demonym": "Spanish",
+    "region": "Europe",
+    "homeCurrency": "EUR",
+    "currencySymbol": "€",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Top-ranked global passport pairing EU access with effortless visa-free entry to all tracked Latin American, East Asian, and Mediterranean hubs."
+  },
+  {
+    "code": "CA",
+    "slug": "canada",
+    "name": "Canada",
+    "demonym": "Canadian",
+    "region": "Americas",
+    "homeCurrency": "CAD",
+    "currencySymbol": "CA$",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Broad visa-free coverage across Europe, Japan, South Korea, Southeast Asia, Mexico, and South America with competitive CAD value in emerging hubs."
+  },
+  {
+    "code": "AU",
+    "slug": "australia",
+    "name": "Australia",
+    "demonym": "Australian",
+    "region": "Asia-Pacific",
+    "homeCurrency": "AUD",
+    "currencySymbol": "A$",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "High-mobility passport with direct short-haul access to Bali, Singapore, Thailand, Malaysia, Japan, and Europe."
+  },
+  {
+    "code": "IN",
+    "slug": "india",
+    "name": "India",
+    "demonym": "Indian",
+    "region": "South Asia",
+    "homeCurrency": "INR",
+    "currencySymbol": "₹",
+    "visaTier": "Fast-Expanding eVisa & VOA",
+    "summary": "Rapidly improving mobility with visa-free access to Thailand, Malaysia, Mauritius, Kenya ETA, plus smooth VOA/eVisa across Bali, Maldives, Sri Lanka, Vietnam, and Oman."
+  },
+  {
+    "code": "BR",
+    "slug": "brazil",
+    "name": "Brazil",
+    "demonym": "Brazilian",
+    "region": "Americas",
+    "homeCurrency": "BRL",
+    "currencySymbol": "R$",
+    "visaTier": "Strong Europe & Americas Access",
+    "summary": "Visa-free entry across Schengen Europe, Balkans, Turkey, Thailand, Malaysia, Japan, South Africa, and all South American neighbors."
+  },
+  {
+    "code": "JP",
+    "slug": "japan",
+    "name": "Japan",
+    "demonym": "Japanese",
+    "region": "East Asia",
+    "homeCurrency": "JPY",
+    "currencySymbol": "¥",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Exceptional global visa-free reach spanning Europe, Southeast Asia, Latin America, GCC, and Africa, where low-cost hubs offset yen softness."
+  },
+  {
+    "code": "KR",
+    "slug": "south-korea",
+    "name": "South Korea",
+    "demonym": "South Korean",
+    "region": "East Asia",
+    "homeCurrency": "KRW",
+    "currencySymbol": "₩",
+    "visaTier": "Tier-1 Global Mobility",
+    "summary": "Top-tier passport with visa-free entry across Europe, Japan, Thailand, Vietnam, Malaysia, Latin America, and the Middle East."
+  },
+  {
+    "code": "TR",
+    "slug": "turkey",
+    "name": "Turkey",
+    "demonym": "Turkish",
+    "region": "Europe & Mediterranean",
+    "homeCurrency": "TRY",
+    "currencySymbol": "₺",
+    "visaTier": "Strong Balkans, Asia & LatAm Access",
+    "summary": "Strong visa-free footprint across the Balkans, Georgia, Japan, South Korea, Thailand, Malaysia, Singapore, Qatar, South Africa, and South America."
+  },
+  {
+    "code": "MY",
+    "slug": "malaysia",
+    "name": "Malaysia",
+    "demonym": "Malaysian",
+    "region": "Southeast Asia",
+    "homeCurrency": "MYR",
+    "currencySymbol": "RM ",
+    "visaTier": "Tier-1 Asia & Europe Mobility",
+    "summary": "ASEAN powerhouse with visa-free entry to Schengen Europe, UK, Japan, South Korea, Turkey, UAE, Balkans, and Latin America."
+  },
+  {
+    "code": "ZA",
+    "slug": "south-africa",
+    "name": "South Africa",
+    "demonym": "South African",
+    "region": "Africa",
+    "homeCurrency": "ZAR",
+    "currencySymbol": "R ",
+    "visaTier": "Strong Asia, Indian Ocean & LatAm Access",
+    "summary": "Visa-free entry to Malaysia, Thailand, Singapore, Bali VOA, Mauritius, Seychelles, Zanzibar, Brazil, Argentina, Peru, and Georgia."
+  }
+]

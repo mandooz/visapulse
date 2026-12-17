@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="VisaPulse privacy policy: how local browser calculations, theme preferences, and optional future analytics or partner links are handled."
+  canonicalPath="/privacy-policy"
+>
+  <section class="section">
+    <div class="container prose">
+      <span class="eyebrow">Privacy First</span>
+      <h1 style="margin-top: 0.6rem;">Privacy Policy</h1>
+      <p class="lead" style="margin-top: 0.75rem;">
+        VisaPulse is engineered to run its Reverse Trip Matcher completely inside your web browser
+        without requiring accounts, logins, or personal passport numbers.
+      </p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <p>
+        We never ask for or store your passport number, legal name, date of birth, payment details,
+        or travel itinerary. Selecting a passport country, budget slider, or travel month runs
+        locally in client-side JavaScript.
+      </p>
+
+      <h2>2. Local Browser Storage</h2>
+      <p>
+        VisaPulse saves only one lightweight key in your browser’s <code>localStorage</code>
+        (<code>visapulse-theme</code>) to remember whether you prefer Dark or Light mode.
+      </p>
+
+      <h2>3. Hosting Logs &amp; Third-Party Links</h2>
+      <p>
+        Standard static web hosting infrastructure may temporarily process anonymized request
+        metadata (such as IP address and user agent) strictly for DDoS protection and uptime. When
+        partner links or display advertising are enabled in the future, clear disclosures and
+        consent controls will apply prior to loading third-party ad scripts.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        For privacy inquiries or data-removal questions, contact{' '}
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

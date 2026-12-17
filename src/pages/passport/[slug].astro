@@ -1,0 +1,437 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TripMatcher from '../../components/TripMatcher.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { SITE } from '../../config/site';
+import { DESTINATIONS, FX_RATES, PASSPORTS } from '../../lib/data';
+import {
+  formatIsoDate,
+  formatMoney,
+  formatUsd,
+  getVisaBadgeClass,
+  getVisaBadgeText,
+  MONTHS_SHORT,
+} from '../../lib/format';
+import {
+  computeFxAnalysis,
+  convertUsdToCurrency,
+  getBestMonthsForDestination,
+} from '../../lib/travel-engine';
+import type { PassportProfile } from '../../lib/types';
+
+export function getStaticPaths() {
+  return PASSPORTS.map((passport) => ({
+    params: { slug: passport.slug },
+    props: { passport },
+  }));
+}
+
+interface Props {
+  passport: PassportProfile;
+}
+
+const { passport } = Astro.props;
+
+const enriched = DESTINATIONS.map((dest) => {
+  const visa = dest.visaByPassport[passport.code] ?? { status: 'visa-required' as const, stayDays: 30 };
+  const fx = computeFxAnalysis(passport.homeCurrency, dest.currency, FX_RATES);
+  const bestMonths = getBestMonthsForDestination(dest).map((i) => MONTHS_SHORT[i]).join(', ');
+  const weekUsd = dest.dailyBudgetUsd.midrange * 7;
+  const weekHome = convertUsdToCurrency(weekUsd, passport.homeCurrency, FX_RATES);
+  return { dest, visa, fx, bestMonths, weekUsd, weekHome };
+});
+
+const visaFreeList = enriched
+  .filter((x) => x.visa.status === 'visa-free')
+  .sort((a, b) => a.dest.dailyBudgetUsd.midrange - b.dest.dailyBudgetUsd.midrange);
+
+const voaAndEvisaList = enriched
+  .filter((x) => x.visa.status === 'voa' || x.visa.status === 'evisa')
+  .sort((a, b) => a.dest.dailyBudgetUsd.midrange - b.dest.dailyBudgetUsd.midrange);
+
+const visaRequiredList = enriched
+  .filter((x) => x.visa.status === 'visa-required')
+  .sort((a, b) => a.dest.dailyBudgetUsd.midrange - b.dest.dailyBudgetUsd.midrange);
+
+const easyAccessCount = visaFreeList.length + voaAndEvisaList.length;
+const budgetLeader = [...visaFreeList, ...voaAndEvisaList].sort(
+  (a, b) => a.dest.dailyBudgetUsd.backpacker - b.dest.dailyBudgetUsd.backpacker
+)[0];
+
+const topFxMatch = [...visaFreeList, ...voaAndEvisaList].sort(
+  (a, b) => b.fx.fxShiftPct - a.fx.fxShiftPct
+)[0];
+
+const usdRate = FX_RATES.rates[passport.homeCurrency] ?? 1;
+
+const faqs = [
+  {
+    q: `How many of VisaPulse's 40 global destinations offer easy entry for ${passport.name} passport holders?`,
+    a: `${passport.name} passport holders have Visa-Free access to ${visaFreeList.length} of our 40 tracked hubs, plus ${voaAndEvisaList.length} destinations offering Visa on Arrival (VOA) or online eVisa — totaling ${easyAccessCount} streamlined destinations without visiting an embassy.`,
+  },
+  {
+    q: `What is the cheapest easy-entry destination for ${passport.demonym} travelers?`,
+    a: budgetLeader
+      ? `${budgetLeader.dest.city}, ${budgetLeader.dest.country} is one of the lowest-cost streamlined picks for ${passport.name} passport holders, with backpacker budgets around ${formatUsd(budgetLeader.dest.dailyBudgetUsd.backpacker)}/day and mid-range stays around ${formatUsd(budgetLeader.dest.dailyBudgetUsd.midrange)}/day (${formatMoney(budgetLeader.weekHome, passport.currencySymbol, passport.homeCurrency)} for 7 days).`
+      : `Use the Reverse Trip Matcher above to filter destinations by your exact daily budget.`,
+  },
+  {
+    q: `Where does ${passport.homeCurrency} currently deliver strong FX purchasing power?`,
+    a: topFxMatch
+      ? `Among streamlined destinations, ${topFxMatch.dest.city} (${topFxMatch.dest.currency}) currently stands out with ${topFxMatch.fx.badgeLabel} relative to ${passport.homeCurrency}, based on our live ${formatIsoDate(FX_RATES.updatedAt)} exchange-rate sync.`
+      : `Exchange rates are refreshed weekly against USD baselines to surface currency sweet spots.`,
+  },
+  {
+    q: `Are visa rules guaranteed at airport check-in for ${passport.name} citizens?`,
+    a: `Visa exemptions, eVisa portals, and conditional entries can change on short notice. Always confirm final entry rules, passport validity (typically 6+ months), and return-ticket requirements with official government portals or your airline before booking.`,
+  },
+];
+
+const canonicalPath = `/passport/${passport.slug}`;
+const pageTitle = `${passport.name} Passport Travel Hub (${passport.code}) — Visa-Free, VOA & eVisa Matcher`;
+const pageDescription = `Explore ${visaFreeList.length} visa-free and ${voaAndEvisaList.length} VOA/eVisa destinations for ${passport.name} passport holders, ranked by daily budget in ${passport.homeCurrency}, exact monthly climate, and live FX value.`;
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: `${passport.name} Passport Hub`,
+        item: `${SITE.url}${canonicalPath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={canonicalPath}
+  structuredData={structuredData}
+>
+  <section class="section-tight" style="padding-top: 2rem;">
+    <div class="container">
+      <nav aria-label="Breadcrumb" style="font-size: 0.84rem; margin-bottom: 1rem;" class="muted">
+        <a href="/">Home</a> / <a href="/#passports">Passports</a> /{' '}
+        <span style="color: var(--text);">{passport.name}</span>
+      </nav>
+
+      <div style="max-width: 840px; margin-bottom: 1.5rem;">
+        <span class="eyebrow">
+          {passport.code} Passport · {passport.visaTier}
+        </span>
+        <h1 style="margin-top: 0.6rem;">
+          Where {passport.name} Passport Holders Can Travel Right Now
+        </h1>
+        <p class="lead" style="margin: 0.7rem 0 0;">{passport.summary}</p>
+      </div>
+
+      <!-- Passport KPI Strip -->
+      <div class="grid-4" style="margin-bottom: 1.75rem;">
+        <div class="card">
+          <div class="muted" style="font-size: 0.76rem; text-transform: uppercase; font-weight: 700;">
+            Visa-Free Hubs
+          </div>
+          <div class="mono" style="font-size: 1.8rem; font-weight: 800; color: var(--emerald);">
+            {visaFreeList.length}
+          </div>
+          <div class="muted" style="font-size: 0.8rem;">out of 40 tracked destinations</div>
+        </div>
+
+        <div class="card">
+          <div class="muted" style="font-size: 0.76rem; text-transform: uppercase; font-weight: 700;">
+            VOA &amp; eVisa Hubs
+          </div>
+          <div class="mono" style="font-size: 1.8rem; font-weight: 800; color: var(--amber);">
+            {voaAndEvisaList.length}
+          </div>
+          <div class="muted" style="font-size: 0.8rem;">online or airport arrival</div>
+        </div>
+
+        <div class="card">
+          <div class="muted" style="font-size: 0.76rem; text-transform: uppercase; font-weight: 700;">
+            Embassy Visa Needed
+          </div>
+          <div class="mono" style="font-size: 1.8rem; font-weight: 800; color: var(--rose);">
+            {visaRequiredList.length}
+          </div>
+          <div class="muted" style="font-size: 0.8rem;">advance consular filing</div>
+        </div>
+
+        <div class="card">
+          <div class="muted" style="font-size: 0.76rem; text-transform: uppercase; font-weight: 700;">
+            Home Currency FX
+          </div>
+          <div class="mono" style="font-size: 1.55rem; font-weight: 800; color: var(--accent);">
+            {passport.homeCurrency}
+          </div>
+          <div class="muted mono" style="font-size: 0.8rem;">
+            1 USD = {usdRate.toFixed(usdRate >= 100 ? 0 : 2)} {passport.homeCurrency}
+          </div>
+        </div>
+      </div>
+
+      <!-- Embedded Pre-Selected Matcher -->
+      <TripMatcher
+        initialPassportCode={passport.code}
+        heading={`${passport.name} Reverse Trip Matcher`}
+        subheading={`Pre-configured for ${passport.name} (${passport.code}) with totals converted into ${passport.homeCurrency}. Adjust travel month, daily budget, and climate below.`}
+      />
+
+      <AdSlot slotKey="inFeed" />
+    </div>
+  </section>
+
+  <!-- Visa-Free Directory -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="badge badge-visa-free">Zero Visa Paperwork</span>
+          <h2 style="margin-top: 0.5rem;">
+            Visa-Free Destinations for {passport.name} Passports ({visaFreeList.length})
+          </h2>
+          <p class="muted" style="margin: 0.3rem 0 0;">
+            Sorted from lowest to highest mid-range daily budget, with 7-day estimates in{' '}
+            {passport.homeCurrency}.
+          </p>
+        </div>
+      </div>
+
+      {
+        visaFreeList.length > 0 ? (
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Destination</th>
+                  <th>Entry &amp; Stay</th>
+                  <th>Daily Budget (USD)</th>
+                  <th>7d Mid-Range ({passport.homeCurrency})</th>
+                  <th>Best Months</th>
+                  <th>FX Signal</th>
+                </tr>
+              </thead>
+              <tbody>
+                {visaFreeList.map(({ dest, visa, fx, bestMonths, weekHome, weekUsd }) => {
+                  const isDomestic = dest.countryCode === passport.code;
+                  return (
+                    <tr>
+                      <td>
+                        <a href={`/destination/${dest.slug}`} style="font-weight: 700;">
+                          {dest.city}
+                        </a>
+                        <div class="muted" style="font-size: 0.78rem;">
+                          {dest.country} · {dest.region}
+                        </div>
+                      </td>
+                      <td>
+                        <span class={getVisaBadgeClass(visa.status)}>
+                          {getVisaBadgeText(visa.status, visa.stayDays, isDomestic)}
+                        </span>
+                        {visa.note && (
+                          <div class="muted" style="font-size: 0.74rem; margin-top: 0.25rem;">
+                            {visa.note}
+                          </div>
+                        )}
+                      </td>
+                      <td class="mono">
+                        ${dest.dailyBudgetUsd.backpacker} / <strong>${dest.dailyBudgetUsd.midrange}</strong> / ${dest.dailyBudgetUsd.comfort}
+                      </td>
+                      <td>
+                        <strong>{formatMoney(weekHome, passport.currencySymbol, passport.homeCurrency)}</strong>
+                        {passport.homeCurrency !== 'USD' && (
+                          <span class="muted" style="font-size: 0.78rem;"> ({formatUsd(weekUsd)})</span>
+                        )}
+                      </td>
+                      <td style="font-size: 0.85rem;">{bestMonths}</td>
+                      <td>
+                        <span
+                          class={
+                            fx.tone === 'hot'
+                              ? 'badge badge-fx-hot'
+                              : fx.tone === 'good'
+                                ? 'badge badge-visa-free'
+                                : 'badge badge-neutral'
+                          }
+                        >
+                          {fx.badgeLabel}
+                        </span>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p class="muted">No visa-free hubs found in this set.</p>
+        )
+      }
+    </div>
+  </section>
+
+  <!-- VOA & eVisa Directory -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="badge badge-evisa">Fast Digital or Airport Entry</span>
+          <h2 style="margin-top: 0.5rem;">
+            Visa on Arrival &amp; eVisa Destinations ({voaAndEvisaList.length})
+          </h2>
+          <p class="muted" style="margin: 0.3rem 0 0;">
+            Streamlined online eVisas, eTAs, and arrival permits available for {passport.name} citizens.
+          </p>
+        </div>
+      </div>
+
+      {
+        voaAndEvisaList.length > 0 ? (
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Destination</th>
+                  <th>Visa Type</th>
+                  <th>Mid-Range / Day</th>
+                  <th>7d Est. ({passport.homeCurrency})</th>
+                  <th>Best Months</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                {voaAndEvisaList.map(({ dest, visa, bestMonths, weekHome, weekUsd }) => (
+                  <tr>
+                    <td>
+                      <a href={`/destination/${dest.slug}`} style="font-weight: 700;">
+                        {dest.city}
+                      </a>
+                      <div class="muted" style="font-size: 0.78rem;">
+                        {dest.country}
+                      </div>
+                    </td>
+                    <td>
+                      <span class={getVisaBadgeClass(visa.status)}>
+                        {getVisaBadgeText(visa.status, visa.stayDays)}
+                      </span>
+                    </td>
+                    <td class="mono">
+                      <strong>${dest.dailyBudgetUsd.midrange}</strong>/day
+                    </td>
+                    <td>
+                      <strong>{formatMoney(weekHome, passport.currencySymbol, passport.homeCurrency)}</strong>
+                      {passport.homeCurrency !== 'USD' && (
+                        <span class="muted" style="font-size: 0.78rem;"> ({formatUsd(weekUsd)})</span>
+                      )}
+                    </td>
+                    <td style="font-size: 0.85rem;">{bestMonths}</td>
+                    <td class="muted" style="font-size: 0.8rem;">
+                      {visa.note ?? 'Apply online or pay arrival fee at immigration'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p class="muted">All streamlined destinations for {passport.name} are already visa-free above.</p>
+        )
+      }
+    </div>
+  </section>
+
+  <!-- Embassy Visa Required (if any) -->
+  {
+    visaRequiredList.length > 0 && (
+      <section class="section-tight">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="badge badge-visa-required">Advance Planning</span>
+              <h2 style="margin-top: 0.5rem;">
+                Destinations Requiring an Advance Visa ({visaRequiredList.length})
+              </h2>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            {visaRequiredList.map(({ dest, visa, bestMonths }) => (
+              <div class="card">
+                <div style="display: flex; justify-content: space-between; gap: 0.5rem;">
+                  <a href={`/destination/${dest.slug}`} style="font-weight: 700;">
+                    {dest.city}, {dest.country}
+                  </a>
+                  <span class="mono muted" style="font-size: 0.8rem;">
+                    ${dest.dailyBudgetUsd.midrange}/d
+                  </span>
+                </div>
+                <div class="muted" style="font-size: 0.8rem; margin-top: 0.35rem;">
+                  Best months: {bestMonths}
+                </div>
+                {visa.note && (
+                  <div style="font-size: 0.78rem; color: var(--amber); margin-top: 0.35rem;">
+                    Tip: {visa.note}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Common Questions</span>
+          <h2 style="margin-top: 0.5rem;">{passport.name} Passport Travel FAQ</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        {
+          faqs.map((faq) => (
+            <details class="faq-item">
+              <summary>{faq.q}</summary>
+              <p>{faq.a}</p>
+            </details>
+          ))
+        }
+      </div>
+
+      <!-- Switch to Another Passport -->
+      <div style="margin-top: 2.5rem;">
+        <h3 style="margin-bottom: 0.85rem;">Compare Another Passport Hub</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          {
+            PASSPORTS.filter((p) => p.code !== passport.code).map((other) => (
+              <a href={`/passport/${other.slug}`} class="btn btn-ghost btn-sm">
+                {other.name} ({other.code})
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

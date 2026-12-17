@@ -1,0 +1,23 @@
+{
+  "name": "visapulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VisaPulse — Reverse Trip Matcher by Passport, Daily Budget, Monthly Weather, and FX Purchasing Power.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "sync": "node scripts/sync-travel-data.mjs",
+    "verify": "node scripts/verify-health.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.3.0",
+    "astro": "^5.7.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.0"
+  }
+}

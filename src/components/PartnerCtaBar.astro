@@ -1,0 +1,80 @@
+---
+import { buildPartnerLinks, MONETIZATION } from '../config/monetization';
+
+interface Props {
+  city: string;
+  country: string;
+  slug: string;
+  compact?: boolean;
+}
+
+const { city, country, slug, compact = false } = Astro.props;
+const links = buildPartnerLinks(city, country, slug);
+---
+
+<div class={compact ? 'cta-strip' : 'panel'} id={compact ? undefined : 'trip-essentials'}>
+  {
+    !compact && (
+      <div style="margin-bottom: 1rem;">
+        <span class="eyebrow">Trip Essentials Checklist</span>
+        <h2 style="margin-top: 0.55rem;">Plan {city} Logistics</h2>
+        <p class="muted" style="margin: 0.35rem 0 0; font-size: 0.92rem;">
+          Key booking components to price before locking flights for {city}, {country}.
+          {MONETIZATION.affiliates.enabled
+            ? ` ${MONETIZATION.affiliates.disclosureText}`
+            : ' Partner links are currently off — use this checklist as a neutral planning guide.'}
+        </p>
+      </div>
+    )
+  }
+
+  <div class={compact ? 'cta-strip' : 'grid-4'}>
+    {
+      links.map((item) =>
+        compact ? (
+          <a
+            href={item.href}
+            class="cta-chip"
+            target={item.isExternal ? '_blank' : undefined}
+            rel={item.isExternal ? 'sponsored noopener noreferrer' : undefined}
+          >
+            {item.label}
+          </a>
+        ) : (
+          <div class="card" style="display: flex; flex-direction: column; gap: 0.55rem;">
+            <span class="badge badge-neutral" style="align-self: flex-start;">
+              {item.partnerName}
+            </span>
+            <h3>{item.label}</h3>
+            <p class="muted" style="margin: 0; font-size: 0.85rem;">
+              {item.provider === 'esim' &&
+                `Pre-load mobile data before landing in ${country} to avoid roaming fees.`}
+              {item.provider === 'stays' &&
+                `Compare refundable central hotels & guesthouses in ${city}.`}
+              {item.provider === 'insurance' &&
+                `Verify medical & delay coverage required by many eVisa & VOA entries.`}
+              {item.provider === 'flights' &&
+                `Track flexible date fares into ${city} across shoulder-season windows.`}
+            </p>
+            <div style="margin-top: auto; padding-top: 0.35rem;">
+              {item.isExternal ? (
+                <a
+                  href={item.href}
+                  class="btn btn-ghost btn-sm"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                >
+                  Check {item.partnerName} &rarr;
+                </a>
+              ) : (
+                <span class="muted" style="font-size: 0.78rem; font-weight: 600;">
+                  Planning guide · Affiliate inactive
+                </span>
+              )}
+            </div>
+          </div>
+        )
+      )
+    }
+  </div>
+</div>

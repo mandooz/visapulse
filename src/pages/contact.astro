@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="Contact VisaPulse"
+  description="Report a visa policy update, suggest a destination or passport, or contact the VisaPulse editorial team."
+  canonicalPath="/contact"
+>
+  <section class="section">
+    <div class="container prose">
+      <span class="eyebrow">Get in Touch</span>
+      <h1 style="margin-top: 0.6rem;">Contact VisaPulse</h1>
+      <p class="lead" style="margin-top: 0.75rem;">
+        Spotted a newly announced visa waiver, eVisa fee change, or seasonal hub we should add next?
+        We welcome verified corrections and data suggestions.
+      </p>
+
+      <div class="grid-2" style="margin-top: 1.5rem;">
+        <div class="card">
+          <h3>Visa &amp; Data Corrections</h3>
+          <p class="muted" style="margin: 0.45rem 0 0.85rem; font-size: 0.9rem;">
+            Include the passport country, destination, and an official government or airline source
+            link so we can verify and update our dataset quickly.
+          </p>
+          <a href={`mailto:${SITE.email}?subject=VisaPulse%20Data%20Update`} class="btn btn-primary btn-sm">
+            Email {SITE.email}
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>Partnerships &amp; General Inquiries</h3>
+          <p class="muted" style="margin: 0.45rem 0 0.85rem; font-size: 0.9rem;">
+            For travel-data API collaborations, affiliate partnerships, or editorial questions, reach
+            us directly via email.
+          </p>
+          <a href={`mailto:${SITE.email}?subject=VisaPulse%20Inquiry`} class="btn btn-ghost btn-sm">
+            Send Inquiry &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

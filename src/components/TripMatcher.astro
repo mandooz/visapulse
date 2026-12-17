@@ -1,0 +1,792 @@
+---
+import {
+  DESTINATIONS,
+  FX_RATES,
+  getDefaultNextMonthIndex,
+  LIVE_WEATHER,
+  PASSPORTS,
+} from '../lib/data';
+import {
+  formatIsoDate,
+  formatMoney,
+  formatUsd,
+  getVisaBadgeClass,
+  getVisaBadgeText,
+  MONTHS,
+} from '../lib/format';
+import { matchDestinations } from '../lib/travel-engine';
+import { buildPartnerLinks } from '../config/monetization';
+
+interface Props {
+  initialPassportCode?: string;
+  heading?: string;
+  subheading?: string;
+}
+
+const {
+  initialPassportCode = 'US',
+  heading = 'Reverse Trip Matcher — Where Can I Go This Month?',
+  subheading = 'Pick your passport, month, daily budget, and climate vibe. VisaPulse scores all 40 global destinations live across visa friction, weather, budget headroom, and FX purchasing power.',
+} = Astro.props;
+
+const defaultMonth = getDefaultNextMonthIndex();
+const defaultBudget = 110;
+const defaultDays = 7;
+
+const initialMatches = matchDestinations(
+  {
+    passportCode: initialPassportCode,
+    monthIndex: defaultMonth,
+    dailyBudgetUsd: defaultBudget,
+    tripDays: defaultDays,
+    climateVibe: 'any',
+    visaFilter: 'easy',
+    sortBy: 'match',
+  },
+  DESTINATIONS,
+  PASSPORTS,
+  FX_RATES,
+  LIVE_WEATHER
+);
+
+const initialPassport =
+  PASSPORTS.find((p) => p.code === initialPassportCode) ?? PASSPORTS[0];
+---
+
+<section
+  class="panel"
+  id="trip-matcher"
+  data-initial-passport={initialPassportCode}
+  aria-labelledby="matcher-heading"
+>
+  <div class="section-head" style="margin-bottom: 1.25rem;">
+    <div>
+      <span class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 6v6l4 2" />
+        </svg>
+        Live Reverse Trip Matcher
+      </span>
+      <h2 id="matcher-heading" style="margin-top: 0.55rem;">{heading}</h2>
+      <p class="muted" style="margin: 0.4rem 0 0; max-width: 72ch; font-size: 0.94rem;">
+        {subheading}
+      </p>
+    </div>
+
+    <div style="text-align: right; font-size: 0.78rem;" class="muted">
+      <div>FX synced: <strong class="mono">{formatIsoDate(FX_RATES.updatedAt)}</strong></div>
+      <div>Live weather: <strong class="mono">{formatIsoDate(LIVE_WEATHER.updatedAt)}</strong></div>
+    </div>
+  </div>
+
+  <!-- Interactive Controls -->
+  <div class="matcher-controls" role="region" aria-label="Trip filter controls">
+    <div class="field">
+      <label for="vp-passport">
+        <span>My Passport</span>
+        <span class="mono" id="vp-home-currency-tag">{initialPassport.homeCurrency}</span>
+      </label>
+      <select id="vp-passport" name="passport">
+        {
+          PASSPORTS.map((p) => (
+            <option value={p.code} selected={p.code === initialPassportCode}>
+              {p.name} ({p.code} · {p.homeCurrency})
+            </option>
+          ))
+        }
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="vp-month">
+        <span>Travel Month</span>
+        <span class="muted">12-month climate</span>
+      </label>
+      <select id="vp-month" name="month">
+        {
+          MONTHS.map((m, idx) => (
+            <option value={idx} selected={idx === defaultMonth}>
+              {m}
+            </option>
+          ))
+        }
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="vp-visa">
+        <span>Visa Requirement</span>
+        <span class="muted">Entry friction</span>
+      </label>
+      <select id="vp-visa" name="visa">
+        <option value="visa-free">Visa-Free Only</option>
+        <option value="easy" selected>Visa-Free + eVisa / VOA</option>
+        <option value="all">Show All (incl. Embassy Visa)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="vp-budget">
+        <span>Daily Budget (USD/day)</span>
+        <strong class="mono" id="vp-budget-val">${defaultBudget}/day</strong>
+      </label>
+      <input
+        id="vp-budget"
+        type="range"
+        min="25"
+        max="300"
+        step="5"
+        value={defaultBudget}
+      />
+      <div class="preset-row" aria-label="Budget presets">
+        <button type="button" class="preset-btn" data-budget="45">$45 Backpacker</button>
+        <button type="button" class="preset-btn active" data-budget="110">$110 Mid-Range</button>
+        <button type="button" class="preset-btn" data-budget="220">$220 Comfort</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="vp-days">
+        <span>Trip Length</span>
+        <strong class="mono" id="vp-days-val">{defaultDays} days</strong>
+      </label>
+      <input
+        id="vp-days"
+        type="range"
+        min="3"
+        max="30"
+        step="1"
+        value={defaultDays}
+      />
+      <div class="preset-row" aria-label="Trip length presets">
+        <button type="button" class="preset-btn" data-days="4">4d Long Weekend</button>
+        <button type="button" class="preset-btn active" data-days="7">7d Classic</button>
+        <button type="button" class="preset-btn" data-days="14">14d Escape</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="vp-climate">
+        <span>Climate Vibe</span>
+        <span class="muted">Target daytime °C</span>
+      </label>
+      <select id="vp-climate" name="climate">
+        <option value="any" selected>Any Climate</option>
+        <option value="warm">Warm &amp; Sunny (22–32°C)</option>
+        <option value="mild">Mild City (14–23°C)</option>
+        <option value="cool">Cool / Crisp (&lt;15°C)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Summary & Sort Strip -->
+  <div
+    style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin: 1.35rem 0 1.15rem; padding-top: 1.1rem; border-top: 1px solid var(--border);"
+  >
+    <div id="vp-result-summary" style="font-size: 0.92rem; font-weight: 600;">
+      Showing <strong>{initialMatches.length}</strong> matching destinations for{' '}
+      <strong>{initialPassport.name}</strong> in <strong>{MONTHS[defaultMonth]}</strong>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+      <label for="vp-sort" class="muted" style="font-size: 0.82rem; font-weight: 700;">
+        Sort by:
+      </label>
+      <select
+        id="vp-sort"
+        style="padding: 0.42rem 0.7rem; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); font-size: 0.84rem; font-weight: 600;"
+      >
+        <option value="match" selected>Best Match Score</option>
+        <option value="budget">Lowest Daily Cost</option>
+        <option value="fx">Best FX Purchasing Power</option>
+        <option value="warmth">Warmest Weather</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Results Grid (SSR Initial Render + Live Client Updates) -->
+  <div id="vp-results-grid" class="match-grid" aria-live="polite">
+    {
+      initialMatches.slice(0, 12).map((item) => {
+        const isDomestic = item.destination.countryCode === initialPassport.code;
+        const ctas = buildPartnerLinks(
+          item.destination.city,
+          item.destination.country,
+          item.destination.slug
+        ).slice(0, 3);
+        return (
+          <article class="card match-card" data-slug={item.destination.slug}>
+            <div class="match-card-top">
+              <div>
+                <h3 style="font-size: 1.12rem;">
+                  <a href={`/destination/${item.destination.slug}`} style="color: var(--text);">
+                    {item.destination.city}
+                  </a>
+                </h3>
+                <div class="muted" style="font-size: 0.82rem;">
+                  {item.destination.country} · {item.destination.region}
+                </div>
+              </div>
+              <div class="score-pill" title="Overall Reverse Trip Match Score">
+                <strong>{item.matchScore}</strong>
+                <span>Match</span>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+              <span class={getVisaBadgeClass(item.visa.status)}>
+                {getVisaBadgeText(item.visa.status, item.visa.stayDays, isDomestic)}
+              </span>
+              <span
+                class={
+                  item.fx.tone === 'hot'
+                    ? 'badge badge-fx-hot'
+                    : item.fx.tone === 'good'
+                      ? 'badge badge-visa-free'
+                      : 'badge badge-neutral'
+                }
+              >
+                {item.fx.badgeLabel}
+              </span>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-item">
+                <small>{MONTHS[defaultMonth]} Weather</small>
+                <strong>
+                  {item.monthTempC}°C · {item.monthRainDays} rain days
+                </strong>
+              </div>
+              <div class="metric-item">
+                <small>{defaultDays}d Trip Est. ({item.matchedTier})</small>
+                <strong>
+                  {formatMoney(item.totalTripHome, item.homeSymbol, item.homeCurrency)}
+                  {item.homeCurrency !== 'USD' && (
+                    <span class="muted" style="font-weight: 600; font-size: 0.78rem;">
+                      {' '}
+                      ({formatUsd(item.totalTripUsd)})
+                    </span>
+                  )}
+                </strong>
+              </div>
+            </div>
+
+            <div class="cta-strip" aria-label="Trip essentials">
+              {ctas.map((cta) => (
+                <a
+                  href={cta.href}
+                  class="cta-chip"
+                  target={cta.isExternal ? '_blank' : undefined}
+                  rel={cta.isExternal ? 'sponsored noopener noreferrer' : undefined}
+                >
+                  {cta.label}
+                </a>
+              ))}
+            </div>
+
+            <div class="card-footer">
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm vp-compare-btn"
+                data-compare-slug={item.destination.slug}
+              >
+                + Compare
+              </button>
+              <a href={`/destination/${item.destination.slug}`} class="btn btn-primary btn-sm">
+                Full Guide &rarr;
+              </a>
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+
+  <div id="vp-empty-state" style="display: none; text-align: center; padding: 2.5rem 1rem;">
+    <h3>No destinations matched these exact filters</h3>
+    <p class="muted" style="margin: 0.45rem auto 1rem; max-width: 48ch;">
+      Try switching Climate Vibe to "Any Climate" or expanding Visa Requirement to "Visa-Free + eVisa / VOA".
+    </p>
+    <button type="button" id="vp-reset-filters" class="btn btn-amber">
+      Reset Filters
+    </button>
+  </div>
+</section>
+
+<!-- Quick Compare Dock -->
+<div id="vp-compare-dock" class="compare-dock" role="region" aria-label="Destination comparison dock">
+  <span style="font-size: 0.82rem; font-weight: 800; color: var(--amber);">
+    Compare (<span id="vp-compare-count">0</span>/3)
+  </span>
+  <div id="vp-compare-chips" class="compare-chips"></div>
+  <div style="display: flex; gap: 0.45rem; margin-left: auto;">
+    <button type="button" id="vp-open-compare" class="btn btn-amber btn-sm">
+      Compare Side-by-Side
+    </button>
+    <button type="button" id="vp-clear-compare" class="btn btn-ghost btn-sm">
+      Clear
+    </button>
+  </div>
+</div>
+
+<!-- Side-by-Side Compare Modal -->
+<div
+  id="vp-compare-modal"
+  class="modal-backdrop"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="vp-compare-title"
+>
+  <div class="modal-dialog">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+      <div>
+        <span class="eyebrow">Side-by-Side Comparison</span>
+        <h2 id="vp-compare-title" style="margin-top: 0.4rem;">Matched Destination Matrix</h2>
+      </div>
+      <button type="button" id="vp-close-compare" class="btn btn-ghost btn-sm" aria-label="Close comparison">
+        Close &times;
+      </button>
+    </div>
+    <div id="vp-compare-body" class="table-wrap"></div>
+  </div>
+</div>
+
+<script>
+  import { DESTINATIONS, FX_RATES, LIVE_WEATHER, PASSPORTS } from '../lib/data';
+  import {
+    formatMoney,
+    formatUsd,
+    getVisaBadgeClass,
+    getVisaBadgeText,
+    MONTHS,
+  } from '../lib/format';
+  import { matchDestinations } from '../lib/travel-engine';
+  import { buildPartnerLinks } from '../config/monetization';
+  import type { ClimateVibe, MatchedDestination, SortMode, VisaFilterMode } from '../lib/types';
+
+  const root = document.getElementById('trip-matcher');
+  if (root) {
+    const passportEl = document.getElementById('vp-passport') as HTMLSelectElement | null;
+    const monthEl = document.getElementById('vp-month') as HTMLSelectElement | null;
+    const visaEl = document.getElementById('vp-visa') as HTMLSelectElement | null;
+    const budgetEl = document.getElementById('vp-budget') as HTMLInputElement | null;
+    const daysEl = document.getElementById('vp-days') as HTMLInputElement | null;
+    const climateEl = document.getElementById('vp-climate') as HTMLSelectElement | null;
+    const sortEl = document.getElementById('vp-sort') as HTMLSelectElement | null;
+
+    const budgetValEl = document.getElementById('vp-budget-val');
+    const daysValEl = document.getElementById('vp-days-val');
+    const currencyTagEl = document.getElementById('vp-home-currency-tag');
+    const summaryEl = document.getElementById('vp-result-summary');
+    const gridEl = document.getElementById('vp-results-grid');
+    const emptyEl = document.getElementById('vp-empty-state');
+    const resetBtn = document.getElementById('vp-reset-filters');
+
+    const compareDock = document.getElementById('vp-compare-dock');
+    const compareCount = document.getElementById('vp-compare-count');
+    const compareChips = document.getElementById('vp-compare-chips');
+    const openCompareBtn = document.getElementById('vp-open-compare');
+    const clearCompareBtn = document.getElementById('vp-clear-compare');
+    const compareModal = document.getElementById('vp-compare-modal');
+    const closeCompareBtn = document.getElementById('vp-close-compare');
+    const compareBody = document.getElementById('vp-compare-body');
+
+    // Sync default month to visitor's actual next month on client
+    if (monthEl) {
+      const nextMonth = (new Date().getMonth() + 1) % 12;
+      monthEl.value = String(nextMonth);
+    }
+
+    let compareSlugs: string[] = [];
+    let latestResults: MatchedDestination[] = [];
+
+    function escapeHtml(text: string): string {
+      return text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderCompareDock() {
+      if (!compareDock || !compareCount || !compareChips) return;
+      compareCount.textContent = String(compareSlugs.length);
+      if (compareSlugs.length === 0) {
+        compareDock.classList.remove('visible');
+        return;
+      }
+      compareDock.classList.add('visible');
+      compareChips.innerHTML = compareSlugs
+        .map((slug) => {
+          const dest = DESTINATIONS.find((d) => d.slug === slug);
+          if (!dest) return '';
+          return `<span class="compare-chip">${escapeHtml(dest.city)} <button type="button" data-remove-compare="${escapeHtml(slug)}" aria-label="Remove ${escapeHtml(dest.city)}">&times;</button></span>`;
+        })
+        .join('');
+
+      compareChips.querySelectorAll<HTMLButtonElement>('[data-remove-compare]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const slug = btn.dataset.removeCompare;
+          if (slug) {
+            compareSlugs = compareSlugs.filter((s) => s !== slug);
+            renderCompareDock();
+            syncCompareButtons();
+          }
+        });
+      });
+    }
+
+    function syncCompareButtons() {
+      document.querySelectorAll<HTMLButtonElement>('.vp-compare-btn').forEach((btn) => {
+        const slug = btn.dataset.compareSlug ?? '';
+        const selected = compareSlugs.includes(slug);
+        btn.textContent = selected ? '✓ Comparing' : '+ Compare';
+        btn.classList.toggle('btn-amber', selected);
+        btn.classList.toggle('btn-ghost', !selected);
+      });
+    }
+
+    function openCompareModal() {
+      if (!compareModal || !compareBody || compareSlugs.length === 0) return;
+
+      const passportCode = passportEl?.value ?? 'US';
+      const monthIdx = Number(monthEl?.value ?? 0);
+      const dailyBudget = Number(budgetEl?.value ?? 110);
+      const tripDays = Number(daysEl?.value ?? 7);
+
+      const allScored = matchDestinations(
+        {
+          passportCode,
+          monthIndex: monthIdx,
+          dailyBudgetUsd: dailyBudget,
+          tripDays,
+          climateVibe: 'any',
+          visaFilter: 'all',
+          sortBy: 'match',
+        },
+        DESTINATIONS,
+        PASSPORTS,
+        FX_RATES,
+        LIVE_WEATHER
+      );
+
+      const selected = compareSlugs
+        .map((slug) => allScored.find((m) => m.destination.slug === slug))
+        .filter((m): m is MatchedDestination => Boolean(m));
+
+      const passport = PASSPORTS.find((p) => p.code === passportCode) ?? PASSPORTS[0];
+
+      const headers = selected
+        .map(
+          (m) =>
+            `<th><a href="/destination/${escapeHtml(m.destination.slug)}">${escapeHtml(m.destination.city)}</a><div class="muted" style="font-weight:500;text-transform:none;">${escapeHtml(m.destination.country)}</div></th>`
+        )
+        .join('');
+
+      const rows: Array<[string, (m: MatchedDestination) => string]> = [
+        [
+          'Match Score',
+          (m) =>
+            `<strong class="mono" style="font-size:1.05rem;">${m.matchScore}/100</strong><div class="muted" style="font-size:0.75rem;">Visa ${m.breakdown.visa} · Budget ${m.breakdown.budget} · Weather ${m.breakdown.weather} · FX ${m.breakdown.fx}</div>`,
+        ],
+        [
+          `${escapeHtml(passport.name)} Visa`,
+          (m) => {
+            const isDom = m.destination.countryCode === passport.code;
+            const noteHtml = m.visa.note
+              ? `<div class="muted" style="font-size:0.75rem;margin-top:0.25rem;">${escapeHtml(m.visa.note)}</div>`
+              : '';
+            return `<span class="${getVisaBadgeClass(m.visa.status)}">${escapeHtml(getVisaBadgeText(m.visa.status, m.visa.stayDays, isDom))}</span>${noteHtml}`;
+          },
+        ],
+        [
+          `${MONTHS[monthIdx]} Climate`,
+          (m) => `<strong>${m.monthTempC}°C</strong> · ${m.monthRainDays} rain days<div class="muted" style="font-size:0.76rem;">${escapeHtml(m.climateLabel)}</div>`,
+        ],
+        [
+          `${tripDays}-Day Estimate`,
+          (m) =>
+            `<strong>${escapeHtml(formatMoney(m.totalTripHome, m.homeSymbol, m.homeCurrency))}</strong>${
+              m.homeCurrency !== 'USD' ? ` <span class="muted">(${escapeHtml(formatUsd(m.totalTripUsd))})</span>` : ''
+            }<div class="muted" style="font-size:0.76rem;">${escapeHtml(formatUsd(m.effectiveDailyUsd))}/day (${escapeHtml(m.matchedTier)})</div>`,
+        ],
+        [
+          'Daily Budget Tiers',
+          (m) =>
+            `<span class="mono">$${m.destination.dailyBudgetUsd.backpacker} / $${m.destination.dailyBudgetUsd.midrange} / $${m.destination.dailyBudgetUsd.comfort}</span><div class="muted" style="font-size:0.74rem;">Backpacker / Mid / Comfort</div>`,
+        ],
+        [
+          'FX Value Signal',
+          (m) => `<strong>${escapeHtml(m.fx.badgeLabel)}</strong><div class="muted" style="font-size:0.75rem;">Local currency: ${escapeHtml(m.destination.currency)}</div>`,
+        ],
+        [
+          'Safety & Wi-Fi',
+          (m) => `<strong>${m.destination.safetyScore}/100</strong> safety · <span class="mono">${m.destination.wifiMbps} Mbps</span>`,
+        ],
+        ['Flight Hub', (m) => `<span style="font-size:0.84rem;">${escapeHtml(m.destination.flightHubNote)}</span>`],
+        [
+          'Top Highlights',
+          (m) =>
+            `<ul style="margin:0;padding-left:1rem;font-size:0.82rem;">${m.destination.highlights
+              .map((h) => `<li>${escapeHtml(h)}</li>`)
+              .join('')}</ul>`,
+        ],
+      ];
+
+      compareBody.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Metric</th>
+              ${headers}
+            </tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                ([label, renderCell]) =>
+                  `<tr><th>${label}</th>${selected.map((m) => `<td>${renderCell(m)}</td>`).join('')}</tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      `;
+
+      compareModal.classList.add('open');
+    }
+
+    function render() {
+      if (!passportEl || !monthEl || !visaEl || !budgetEl || !daysEl || !climateEl || !sortEl || !gridEl) {
+        return;
+      }
+
+      const passportCode = passportEl.value;
+      const monthIndex = Number(monthEl.value);
+      const visaFilter = visaEl.value as VisaFilterMode;
+      const dailyBudgetUsd = Number(budgetEl.value);
+      const tripDays = Number(daysEl.value);
+      const climateVibe = climateEl.value as ClimateVibe;
+      const sortBy = sortEl.value as SortMode;
+
+      const passport = PASSPORTS.find((p) => p.code === passportCode) ?? PASSPORTS[0];
+
+      if (budgetValEl) budgetValEl.textContent = `$${dailyBudgetUsd}/day`;
+      if (daysValEl) daysValEl.textContent = `${tripDays} days`;
+      if (currencyTagEl) currencyTagEl.textContent = passport.homeCurrency;
+
+      // Sync preset pill states
+      root?.querySelectorAll<HTMLButtonElement>('[data-budget]').forEach((btn) => {
+        btn.classList.toggle('active', Number(btn.dataset.budget) === dailyBudgetUsd);
+      });
+      root?.querySelectorAll<HTMLButtonElement>('[data-days]').forEach((btn) => {
+        btn.classList.toggle('active', Number(btn.dataset.days) === tripDays);
+      });
+
+      latestResults = matchDestinations(
+        {
+          passportCode,
+          monthIndex,
+          dailyBudgetUsd,
+          tripDays,
+          climateVibe,
+          visaFilter,
+          sortBy,
+        },
+        DESTINATIONS,
+        PASSPORTS,
+        FX_RATES,
+        LIVE_WEATHER
+      );
+
+      if (summaryEl) {
+        summaryEl.innerHTML = `Showing <strong>${latestResults.length}</strong> matching destination${
+          latestResults.length === 1 ? '' : 's'
+        } for <strong>${escapeHtml(passport.name)}</strong> in <strong>${MONTHS[monthIndex]}</strong> · $${dailyBudgetUsd}/day × ${tripDays}d`;
+      }
+
+      if (latestResults.length === 0) {
+        gridEl.innerHTML = '';
+        if (emptyEl) emptyEl.style.display = 'block';
+        return;
+      }
+
+      if (emptyEl) emptyEl.style.display = 'none';
+
+      gridEl.innerHTML = latestResults
+        .map((item) => {
+          const isDomestic = item.destination.countryCode === passport.code;
+          const isCompared = compareSlugs.includes(item.destination.slug);
+          const fxBadgeClass =
+            item.fx.tone === 'hot'
+              ? 'badge badge-fx-hot'
+              : item.fx.tone === 'good'
+                ? 'badge badge-visa-free'
+                : 'badge badge-neutral';
+
+          const homeTotal = formatMoney(item.totalTripHome, item.homeSymbol, item.homeCurrency);
+          const usdTotalHtml =
+            item.homeCurrency !== 'USD'
+              ? ` <span class="muted" style="font-weight:600;font-size:0.78rem;">(${escapeHtml(formatUsd(item.totalTripUsd))})</span>`
+              : '';
+
+          const budgetStatus =
+            item.budgetDeltaPerDay >= 0
+              ? `<span style="color:var(--emerald);font-weight:700;">Fits $${dailyBudgetUsd}/day</span> · ${escapeHtml(formatUsd(item.effectiveDailyUsd))}/day (${escapeHtml(item.matchedTier)})`
+              : `<span style="color:var(--amber);font-weight:700;">+$${Math.abs(item.budgetDeltaPerDay)}/day over target</span> · min ${escapeHtml(formatUsd(item.effectiveDailyUsd))}/day`;
+
+          const liveHtml = item.liveSnapshot
+            ? `<span class="badge badge-neutral" title="Live Open-Meteo snapshot">Now ${Math.round(item.liveSnapshot.temperatureC)}°C · ${escapeHtml(item.liveSnapshot.condition)}</span>`
+            : '';
+
+          const ctas = buildPartnerLinks(
+            item.destination.city,
+            item.destination.country,
+            item.destination.slug
+          ).slice(0, 3);
+
+          const ctaHtml = ctas
+            .map(
+              (cta) =>
+                `<a href="${escapeHtml(cta.href)}" class="cta-chip"${
+                  cta.isExternal ? ' target="_blank" rel="sponsored noopener noreferrer"' : ''
+                }>${escapeHtml(cta.label)}</a>`
+            )
+            .join('');
+
+          return `
+            <article class="card match-card" data-slug="${escapeHtml(item.destination.slug)}">
+              <div class="match-card-top">
+                <div>
+                  <h3 style="font-size:1.12rem;">
+                    <a href="/destination/${escapeHtml(item.destination.slug)}" style="color:var(--text);">
+                      ${escapeHtml(item.destination.city)}
+                    </a>
+                  </h3>
+                  <div class="muted" style="font-size:0.82rem;">
+                    ${escapeHtml(item.destination.country)} · ${escapeHtml(item.destination.region)}
+                  </div>
+                </div>
+                <div class="score-pill" title="Visa ${item.breakdown.visa} + Budget ${item.breakdown.budget} + Weather ${item.breakdown.weather} + FX ${item.breakdown.fx}">
+                  <strong>${item.matchScore}</strong>
+                  <span>Match</span>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+                <span class="${getVisaBadgeClass(item.visa.status)}">
+                  ${escapeHtml(getVisaBadgeText(item.visa.status, item.visa.stayDays, isDomestic))}
+                </span>
+                <span class="${fxBadgeClass}">
+                  ${escapeHtml(item.fx.badgeLabel)}
+                </span>
+                ${liveHtml}
+              </div>
+
+              <div class="metric-row">
+                <div class="metric-item">
+                  <small>${MONTHS[monthIndex]} Weather</small>
+                  <strong>${item.monthTempC}°C · ${item.monthRainDays} rain days</strong>
+                </div>
+                <div class="metric-item">
+                  <small>${tripDays}d Trip Est.</small>
+                  <strong>${escapeHtml(homeTotal)}${usdTotalHtml}</strong>
+                </div>
+              </div>
+
+              <div style="font-size:0.79rem;" class="muted">
+                ${budgetStatus}
+              </div>
+
+              ${
+                item.visa.note
+                  ? `<div class="muted" style="font-size:0.76rem;line-height:1.4;">Note: ${escapeHtml(item.visa.note)}</div>`
+                  : ''
+              }
+
+              <div class="cta-strip" aria-label="Trip essentials">
+                ${ctaHtml}
+              </div>
+
+              <div class="card-footer">
+                <button
+                  type="button"
+                  class="btn ${isCompared ? 'btn-amber' : 'btn-ghost'} btn-sm vp-compare-btn"
+                  data-compare-slug="${escapeHtml(item.destination.slug)}"
+                >
+                  ${isCompared ? '✓ Comparing' : '+ Compare'}
+                </button>
+                <a href="/destination/${escapeHtml(item.destination.slug)}" class="btn btn-primary btn-sm">
+                  Full Guide &rarr;
+                </a>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      gridEl.querySelectorAll<HTMLButtonElement>('.vp-compare-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const slug = btn.dataset.compareSlug;
+          if (!slug) return;
+          if (compareSlugs.includes(slug)) {
+            compareSlugs = compareSlugs.filter((s) => s !== slug);
+          } else {
+            if (compareSlugs.length >= 3) {
+              compareSlugs.shift();
+            }
+            compareSlugs.push(slug);
+          }
+          renderCompareDock();
+          syncCompareButtons();
+        });
+      });
+    }
+
+    [passportEl, monthEl, visaEl, budgetEl, daysEl, climateEl, sortEl].forEach((el) => {
+      el?.addEventListener('input', render);
+      el?.addEventListener('change', render);
+    });
+
+    root.querySelectorAll<HTMLButtonElement>('[data-budget]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (budgetEl && btn.dataset.budget) {
+          budgetEl.value = btn.dataset.budget;
+          render();
+        }
+      });
+    });
+
+    root.querySelectorAll<HTMLButtonElement>('[data-days]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (daysEl && btn.dataset.days) {
+          daysEl.value = btn.dataset.days;
+          render();
+        }
+      });
+    });
+
+    resetBtn?.addEventListener('click', () => {
+      if (visaEl) visaEl.value = 'easy';
+      if (climateEl) climateEl.value = 'any';
+      if (budgetEl) budgetEl.value = '110';
+      if (daysEl) daysEl.value = '7';
+      if (sortEl) sortEl.value = 'match';
+      render();
+    });
+
+    openCompareBtn?.addEventListener('click', openCompareModal);
+    clearCompareBtn?.addEventListener('click', () => {
+      compareSlugs = [];
+      renderCompareDock();
+      syncCompareButtons();
+    });
+    closeCompareBtn?.addEventListener('click', () => compareModal?.classList.remove('open'));
+    compareModal?.addEventListener('click', (e) => {
+      if (e.target === compareModal) compareModal.classList.remove('open');
+    });
+
+    render();
+  }
+</script>
