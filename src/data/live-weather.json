@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:06:13.488Z",
+  "updatedAt": "2026-12-20T12:51:57.296Z",
   "source": "open-meteo.com",
   "lastBatchSlugs": [
     "istanbul",
@@ -17,100 +17,100 @@
   ],
   "snapshots": {
     "istanbul": {
-      "temperatureC": 1,
-      "humidityPct": 92,
-      "windKmh": 3.1,
+      "temperatureC": 15.3,
+      "humidityPct": 68,
+      "windKmh": 16.3,
       "weatherCode": 0,
       "condition": "Clear Sky",
-      "observedAt": "2026-12-17T06:06:13.082Z"
+      "observedAt": "2026-12-20T12:51:57.177Z"
     },
     "tbilisi": {
-      "temperatureC": 2.2,
-      "humidityPct": 62,
-      "windKmh": 33.2,
-      "weatherCode": 2,
+      "temperatureC": 5.7,
+      "humidityPct": 54,
+      "windKmh": 2.6,
+      "weatherCode": 1,
       "condition": "Partly Cloudy",
-      "observedAt": "2026-12-17T06:06:13.291Z"
+      "observedAt": "2026-12-20T12:51:57.165Z"
     },
     "kuala-lumpur": {
-      "temperatureC": 29.2,
-      "humidityPct": 77,
-      "windKmh": 6.8,
-      "weatherCode": 80,
-      "condition": "Rain Showers",
-      "observedAt": "2026-12-17T06:06:13.292Z"
+      "temperatureC": 26.1,
+      "humidityPct": 96,
+      "windKmh": 4.1,
+      "weatherCode": 3,
+      "condition": "Overcast",
+      "observedAt": "2026-12-20T12:51:57.162Z"
     },
     "bangkok": {
-      "temperatureC": 33.1,
-      "humidityPct": 51,
-      "windKmh": 5.9,
-      "weatherCode": 51,
-      "condition": "Light Drizzle",
-      "observedAt": "2026-12-17T06:06:13.325Z"
-    },
-    "bali": {
-      "temperatureC": 26.6,
-      "humidityPct": 85,
-      "windKmh": 7.3,
-      "weatherCode": 53,
-      "condition": "Light Drizzle",
-      "observedAt": "2026-12-17T06:06:13.406Z"
-    },
-    "hanoi": {
-      "temperatureC": 16.2,
-      "humidityPct": 78,
-      "windKmh": 9.4,
-      "weatherCode": 3,
-      "condition": "Overcast",
-      "observedAt": "2026-12-17T06:06:13.405Z"
-    },
-    "tokyo": {
-      "temperatureC": 6,
-      "humidityPct": 97,
-      "windKmh": 5.5,
-      "weatherCode": 3,
-      "condition": "Overcast",
-      "observedAt": "2026-12-17T06:06:13.406Z"
-    },
-    "seoul": {
-      "temperatureC": 5.9,
-      "humidityPct": 57,
-      "windKmh": 11.2,
-      "weatherCode": 2,
-      "condition": "Partly Cloudy",
-      "observedAt": "2026-12-17T06:06:13.408Z"
-    },
-    "dubai": {
-      "temperatureC": 24.7,
-      "humidityPct": 47,
-      "windKmh": 10.2,
+      "temperatureC": 29.1,
+      "humidityPct": 67,
+      "windKmh": 6.3,
       "weatherCode": 0,
       "condition": "Clear Sky",
-      "observedAt": "2026-12-17T06:06:13.482Z"
+      "observedAt": "2026-12-20T12:51:57.202Z"
     },
-    "sharm-el-sheikh": {
-      "temperatureC": 15.6,
-      "humidityPct": 52,
+    "bali": {
+      "temperatureC": 23.6,
+      "humidityPct": 98,
+      "windKmh": 1,
+      "weatherCode": 3,
+      "condition": "Overcast",
+      "observedAt": "2026-12-20T12:51:57.250Z"
+    },
+    "hanoi": {
+      "temperatureC": 13.1,
+      "humidityPct": 65,
+      "windKmh": 7.7,
+      "weatherCode": 2,
+      "condition": "Partly Cloudy",
+      "observedAt": "2026-12-20T12:51:57.247Z"
+    },
+    "tokyo": {
+      "temperatureC": 1,
+      "humidityPct": 97,
+      "windKmh": 6.1,
+      "weatherCode": 53,
+      "condition": "Light Drizzle",
+      "observedAt": "2026-12-20T12:51:57.240Z"
+    },
+    "seoul": {
+      "temperatureC": -1.9,
+      "humidityPct": 51,
       "windKmh": 6.1,
       "weatherCode": 0,
       "condition": "Clear Sky",
-      "observedAt": "2026-12-17T06:06:13.481Z"
+      "observedAt": "2026-12-20T12:51:57.246Z"
     },
-    "amman-petra": {
-      "temperatureC": 7.7,
-      "humidityPct": 90,
-      "windKmh": 14.5,
-      "weatherCode": 3,
-      "condition": "Overcast",
-      "observedAt": "2026-12-17T06:06:13.483Z"
-    },
-    "marrakech": {
-      "temperatureC": 7,
-      "humidityPct": 59,
-      "windKmh": 4.5,
+    "dubai": {
+      "temperatureC": 21.5,
+      "humidityPct": 41,
+      "windKmh": 14.8,
       "weatherCode": 0,
       "condition": "Clear Sky",
-      "observedAt": "2026-12-17T06:06:13.488Z"
+      "observedAt": "2026-12-20T12:51:57.296Z"
+    },
+    "sharm-el-sheikh": {
+      "temperatureC": 23.7,
+      "humidityPct": 24,
+      "windKmh": 5.9,
+      "weatherCode": 0,
+      "condition": "Clear Sky",
+      "observedAt": "2026-12-20T12:51:57.294Z"
+    },
+    "amman-petra": {
+      "temperatureC": 12.6,
+      "humidityPct": 36,
+      "windKmh": 13.4,
+      "weatherCode": 0,
+      "condition": "Clear Sky",
+      "observedAt": "2026-12-20T12:51:57.287Z"
+    },
+    "marrakech": {
+      "temperatureC": 16.5,
+      "humidityPct": 64,
+      "windKmh": 8.8,
+      "weatherCode": 3,
+      "condition": "Overcast",
+      "observedAt": "2026-12-20T12:51:57.294Z"
     }
   }
 }
